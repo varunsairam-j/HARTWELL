@@ -1,0 +1,4 @@
+payment_method,Transaction_Count,Total_Payment_Amount,Average_Payment_Amount
+"Net Banking",50,338440.65,6768.81
+UPI,50,306391.50,6127.83
+Wallet,50,251930.20,5038.60

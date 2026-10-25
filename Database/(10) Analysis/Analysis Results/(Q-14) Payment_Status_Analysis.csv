@@ -1,0 +1,3 @@
+payment_status,Total_Transactions,Total_Payment_Amount,Average_Payment_Amount
+PAID,150,896762.35,5978.42
+REFUNDED,100,643229.35,6432.29

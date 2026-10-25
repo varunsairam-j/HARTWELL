@@ -1,0 +1,6 @@
+Field,Type,Null,Key,Default,Extra
+Audit_ID,int,NO,PRI,NULL,auto_increment
+Product_ID,int,NO,,NULL,
+Old_Stock,int,YES,,NULL,
+New_Stock,int,YES,,NULL,
+Change_Date,timestamp,YES,,CURRENT_TIMESTAMP,DEFAULT_GENERATED

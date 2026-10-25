@@ -1,0 +1,251 @@
+payment_id,order_id,payment_method,payment_amount
+1,1,"Net Banking",6195.00
+2,2,"Credit Card",1716.20
+3,3,Wallet,7333.15
+4,4,"Debit Card",2596.00
+5,5,UPI,6704.10
+6,6,"Net Banking",12091.20
+7,7,"Credit Card",14236.65
+8,8,Wallet,1043.10
+9,9,"Debit Card",12903.15
+10,10,UPI,5835.10
+11,11,"Net Banking",8043.70
+12,12,"Credit Card",778.05
+13,13,Wallet,1122.15
+14,14,"Debit Card",9816.05
+15,15,UPI,10717.70
+16,16,"Net Banking",899.00
+17,17,"Credit Card",1042.15
+18,18,Wallet,10493.10
+19,19,"Debit Card",4053.70
+20,20,UPI,149.00
+21,21,"Net Banking",2373.05
+22,22,"Credit Card",9654.20
+23,23,Wallet,9101.30
+24,24,"Debit Card",499.00
+25,25,UPI,2592.20
+26,26,"Net Banking",4033.30
+27,27,"Credit Card",7490.30
+28,28,Wallet,1181.05
+29,29,"Debit Card",7038.15
+30,30,UPI,10896.25
+31,31,"Net Banking",8286.20
+32,32,"Credit Card",1043.10
+33,33,Wallet,1997.00
+34,34,"Debit Card",17421.20
+35,35,UPI,5657.30
+36,36,"Net Banking",5846.10
+37,37,"Credit Card",7185.15
+38,38,Wallet,5368.15
+39,39,"Debit Card",11953.15
+40,40,UPI,1328.10
+41,41,"Net Banking",7489.15
+42,42,"Credit Card",3199.25
+43,43,Wallet,6297.10
+44,44,"Debit Card",2027.10
+45,45,UPI,11142.10
+46,46,"Net Banking",4920.15
+47,47,"Credit Card",6985.15
+48,48,Wallet,4637.10
+49,49,"Debit Card",2095.65
+50,50,UPI,6362.15
+51,51,"Net Banking",9860.25
+52,52,"Credit Card",1181.05
+53,53,Wallet,2175.05
+54,54,"Debit Card",1357.70
+55,55,UPI,9844.20
+56,56,"Net Banking",2468.10
+57,57,"Credit Card",12733.05
+58,58,Wallet,6715.60
+59,59,"Debit Card",12228.15
+60,60,UPI,1799.10
+61,61,"Net Banking",1528.20
+62,62,"Credit Card",3593.25
+63,63,Wallet,10848.30
+64,64,"Debit Card",1328.10
+65,65,UPI,13293.00
+66,66,"Net Banking",3964.15
+67,67,"Credit Card",11435.15
+68,68,Wallet,1043.10
+69,69,"Debit Card",1677.20
+70,70,UPI,3449.75
+71,71,"Net Banking",15488.15
+72,72,"Credit Card",1946.10
+73,73,Wallet,1581.05
+74,74,"Debit Card",3939.10
+75,75,UPI,8567.20
+76,76,"Net Banking",9996.00
+77,77,"Credit Card",2757.65
+78,78,Wallet,5736.15
+79,79,"Debit Card",16421.20
+80,80,UPI,2396.00
+81,81,"Net Banking",8535.10
+82,82,"Credit Card",4606.15
+83,83,Wallet,10646.20
+84,84,"Debit Card",4717.05
+85,85,UPI,5004.20
+86,86,"Net Banking",11330.10
+87,87,"Credit Card",9019.20
+88,88,Wallet,3946.05
+89,89,"Debit Card",14094.00
+90,90,UPI,17634.20
+91,91,"Net Banking",19017.30
+92,92,"Credit Card",2062.05
+93,93,Wallet,4372.05
+94,94,"Debit Card",9959.15
+95,95,UPI,10318.20
+96,96,"Net Banking",1139.05
+97,97,"Credit Card",16144.10
+98,98,Wallet,3644.10
+99,99,"Debit Card",7919.25
+100,100,UPI,5996.00
+101,101,"Net Banking",14470.05
+102,102,"Credit Card",4774.70
+103,103,Wallet,3841.25
+104,104,"Debit Card",798.00
+105,105,UPI,3593.10
+106,106,"Net Banking",6400.30
+107,107,"Credit Card",17933.65
+108,108,Wallet,6823.05
+109,109,"Debit Card",17592.15
+110,110,UPI,17109.55
+111,111,"Net Banking",23108.20
+112,112,"Credit Card",6782.05
+113,113,Wallet,5515.20
+114,114,"Debit Card",3798.15
+115,115,UPI,11257.20
+116,116,"Net Banking",2563.55
+117,117,"Credit Card",6195.00
+118,118,Wallet,3597.20
+119,119,"Debit Card",8509.65
+120,120,UPI,1737.10
+121,121,"Net Banking",2448.05
+122,122,"Credit Card",5935.10
+123,123,Wallet,4344.10
+124,124,"Debit Card",4797.00
+125,125,UPI,5094.10
+126,126,"Net Banking",5833.15
+127,127,"Credit Card",8880.05
+128,128,Wallet,1767.05
+129,129,"Debit Card",5403.10
+130,130,UPI,2811.15
+131,131,"Net Banking",9823.15
+132,132,"Credit Card",948.10
+133,133,Wallet,2865.20
+134,134,"Debit Card",2266.15
+135,135,UPI,10725.25
+136,136,"Net Banking",1079.10
+137,137,"Credit Card",4590.10
+138,138,Wallet,1435.55
+139,139,"Debit Card",11413.15
+140,140,UPI,973.05
+141,141,"Net Banking",16157.15
+142,142,"Credit Card",2513.20
+143,143,Wallet,11031.20
+144,144,"Debit Card",1737.10
+145,145,UPI,1897.00
+146,146,"Net Banking",4937.10
+147,147,"Credit Card",12217.35
+148,148,Wallet,1804.05
+149,149,"Debit Card",2132.65
+150,150,UPI,7396.10
+151,151,"Net Banking",5845.15
+152,152,"Credit Card",1709.10
+153,153,Wallet,4556.20
+154,154,"Debit Card",8301.20
+155,155,UPI,5228.20
+156,156,"Net Banking",1363.05
+157,157,"Credit Card",6329.05
+158,158,Wallet,11577.25
+159,159,"Debit Card",5026.10
+160,160,UPI,599.00
+161,161,"Net Banking",2747.00
+162,162,"Credit Card",10932.05
+163,163,Wallet,11158.15
+164,164,"Debit Card",449.10
+165,165,UPI,5746.10
+166,166,"Net Banking",5452.20
+167,167,"Credit Card",9406.30
+168,168,Wallet,1946.10
+169,169,"Debit Card",5136.10
+170,170,UPI,7019.15
+171,171,"Net Banking",11863.20
+172,172,"Credit Card",1079.10
+173,173,Wallet,2069.10
+174,174,"Debit Card",5383.15
+175,175,UPI,9276.70
+176,176,"Net Banking",4797.00
+177,177,"Credit Card",7645.15
+178,178,Wallet,8278.25
+179,179,"Debit Card",12958.15
+180,180,UPI,778.05
+181,181,"Net Banking",7534.10
+182,182,"Credit Card",4272.15
+183,183,Wallet,9543.10
+184,184,"Debit Card",1996.00
+185,185,UPI,2439.10
+186,186,"Net Banking",4806.05
+187,187,"Credit Card",5792.35
+188,188,Wallet,973.05
+189,189,"Debit Card",2645.10
+190,190,UPI,1352.20
+191,191,"Net Banking",6558.70
+192,192,"Credit Card",2997.00
+193,193,Wallet,1648.05
+194,194,"Debit Card",11753.20
+195,195,UPI,6213.70
+196,196,"Net Banking",6782.05
+197,197,"Credit Card",2395.00
+198,198,Wallet,2610.15
+199,199,"Debit Card",13535.25
+200,200,UPI,1709.10
+201,201,"Net Banking",5599.10
+202,202,"Credit Card",8700.15
+203,203,Wallet,14678.10
+204,204,"Debit Card",948.10
+205,205,UPI,3225.10
+206,206,"Net Banking",5795.00
+207,207,"Credit Card",6528.10
+208,208,Wallet,3946.05
+209,209,"Debit Card",12638.10
+210,210,UPI,7116.15
+211,211,"Net Banking",8286.75
+212,212,"Credit Card",224.10
+213,213,Wallet,4625.10
+214,214,"Debit Card",6797.25
+215,215,UPI,7321.20
+216,216,"Net Banking",2027.10
+217,217,"Credit Card",5122.10
+218,218,Wallet,4238.15
+219,219,"Debit Card",6025.25
+220,220,UPI,134.10
+221,221,"Net Banking",2665.10
+222,222,"Credit Card",4965.15
+223,223,Wallet,6355.25
+224,224,"Debit Card",1047.00
+225,225,UPI,4272.15
+226,226,"Net Banking",6301.15
+227,227,"Credit Card",26926.25
+228,228,Wallet,5846.10
+229,229,"Debit Card",1482.15
+230,230,UPI,13434.60
+231,231,"Net Banking",7582.75
+232,232,"Credit Card",998.00
+233,233,Wallet,3133.10
+234,234,"Debit Card",7292.10
+235,235,UPI,2813.20
+236,236,"Net Banking",973.05
+237,237,"Credit Card",2580.65
+238,238,Wallet,3234.10
+239,239,"Debit Card",12018.25
+240,240,UPI,9746.10
+241,241,"Net Banking",1797.00
+242,242,"Credit Card",10917.15
+243,243,Wallet,8671.05
+244,244,"Debit Card",6648.10
+245,245,UPI,2715.05
+246,246,"Net Banking",9342.10
+247,247,"Credit Card",6228.30
+248,248,Wallet,539.10
+249,249,"Debit Card",3334.10
+250,250,UPI,12973.10

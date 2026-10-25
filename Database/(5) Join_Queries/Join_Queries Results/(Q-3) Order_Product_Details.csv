@@ -1,0 +1,626 @@
+Order_ID,Product_Name,Quantity,Unit_Price
+11,"Wireless Mouse",4,799.00
+51,"Wireless Mouse",3,799.00
+55,"Wireless Mouse",3,799.00
+61,"Wireless Mouse",1,799.00
+78,"Wireless Mouse",3,799.00
+98,"Wireless Mouse",1,799.00
+102,"Wireless Mouse",3,799.00
+125,"Wireless Mouse",4,799.00
+134,"Wireless Mouse",1,799.00
+143,"Wireless Mouse",3,799.00
+146,"Wireless Mouse",3,799.00
+178,"Wireless Mouse",3,799.00
+190,"Wireless Mouse",1,799.00
+206,"Wireless Mouse",2,799.00
+231,"Wireless Mouse",4,799.00
+1,"Bluetooth Speaker",2,2499.00
+6,"Bluetooth Speaker",2,2499.00
+7,"Bluetooth Speaker",2,2499.00
+63,"Bluetooth Speaker",3,2499.00
+76,"Bluetooth Speaker",4,2499.00
+158,"Bluetooth Speaker",3,2499.00
+165,"Bluetooth Speaker",2,2499.00
+170,"Bluetooth Speaker",2,2499.00
+199,"Bluetooth Speaker",2,2499.00
+230,"Bluetooth Speaker",3,2499.00
+237,"Bluetooth Speaker",1,2499.00
+240,"Bluetooth Speaker",4,2499.00
+242,"Bluetooth Speaker",3,2499.00
+250,"Bluetooth Speaker",3,2499.00
+5,"USB-C Hub",3,1899.00
+18,"USB-C Hub",3,1899.00
+23,"USB-C Hub",4,1899.00
+34,"USB-C Hub",1,1899.00
+79,"USB-C Hub",3,1899.00
+117,"USB-C Hub",3,1899.00
+143,"USB-C Hub",4,1899.00
+148,"USB-C Hub",1,1899.00
+151,"USB-C Hub",1,1899.00
+152,"USB-C Hub",1,1899.00
+162,"USB-C Hub",3,1899.00
+171,"USB-C Hub",3,1899.00
+178,"USB-C Hub",3,1899.00
+200,"USB-C Hub",1,1899.00
+34,"Mechanical Keyboard",4,3499.00
+46,"Mechanical Keyboard",1,3499.00
+65,"Mechanical Keyboard",3,3499.00
+79,"Mechanical Keyboard",2,3499.00
+89,"Mechanical Keyboard",3,3499.00
+90,"Mechanical Keyboard",4,3499.00
+97,"Mechanical Keyboard",3,3499.00
+101,"Mechanical Keyboard",4,3499.00
+107,"Mechanical Keyboard",2,3499.00
+108,"Mechanical Keyboard",2,3499.00
+109,"Mechanical Keyboard",4,3499.00
+110,"Mechanical Keyboard",4,3499.00
+111,"Mechanical Keyboard",4,3499.00
+141,"Mechanical Keyboard",4,3499.00
+209,"Mechanical Keyboard",3,3499.00
+227,"Mechanical Keyboard",4,3499.00
+244,"Mechanical Keyboard",2,3499.00
+22,"Power Bank",3,1599.00
+29,"Power Bank",4,1599.00
+35,"Power Bank",1,1599.00
+48,"Power Bank",3,1599.00
+67,"Power Bank",2,1599.00
+75,"Power Bank",4,1599.00
+79,"Power Bank",2,1599.00
+81,"Power Bank",4,1599.00
+95,"Power Bank",3,1599.00
+114,"Power Bank",1,1599.00
+124,"Power Bank",3,1599.00
+127,"Power Bank",2,1599.00
+130,"Power Bank",1,1599.00
+147,"Power Bank",3,1599.00
+167,"Power Bank",3,1599.00
+181,"Power Bank",4,1599.00
+202,"Power Bank",2,1599.00
+219,"Power Bank",1,1599.00
+226,"Power Bank",1,1599.00
+3,"Wired Earphones",2,499.00
+6,"Wired Earphones",3,499.00
+15,"Wired Earphones",4,499.00
+19,"Wired Earphones",1,499.00
+23,"Wired Earphones",2,499.00
+46,"Wired Earphones",2,499.00
+66,"Wired Earphones",3,499.00
+98,"Wired Earphones",3,499.00
+113,"Wired Earphones",1,499.00
+118,"Wired Earphones",3,499.00
+142,"Wired Earphones",2,499.00
+195,"Wired Earphones",1,499.00
+198,"Wired Earphones",2,499.00
+223,"Wired Earphones",3,499.00
+242,"Wired Earphones",4,499.00
+249,"Wired Earphones",2,499.00
+3,"LED Desk Lamp",1,1199.00
+15,"LED Desk Lamp",4,1199.00
+25,"LED Desk Lamp",2,1199.00
+57,"LED Desk Lamp",3,1199.00
+87,"LED Desk Lamp",4,1199.00
+89,"LED Desk Lamp",3,1199.00
+91,"LED Desk Lamp",4,1199.00
+96,"LED Desk Lamp",1,1199.00
+126,"LED Desk Lamp",1,1199.00
+135,"LED Desk Lamp",4,1199.00
+136,"LED Desk Lamp",1,1199.00
+154,"LED Desk Lamp",4,1199.00
+161,"LED Desk Lamp",2,1199.00
+172,"LED Desk Lamp",1,1199.00
+206,"LED Desk Lamp",1,1199.00
+1,"Water Bottle",3,399.00
+19,"Water Bottle",1,399.00
+46,"Water Bottle",2,399.00
+51,"Water Bottle",3,399.00
+53,"Water Bottle",4,399.00
+63,"Water Bottle",2,399.00
+74,"Water Bottle",2,399.00
+115,"Water Bottle",2,399.00
+135,"Water Bottle",4,399.00
+147,"Water Bottle",1,399.00
+170,"Water Bottle",1,399.00
+175,"Water Bottle",3,399.00
+182,"Water Bottle",2,399.00
+210,"Water Bottle",1,399.00
+3,"Storage Containers",2,699.00
+39,"Storage Containers",1,699.00
+44,"Storage Containers",3,699.00
+67,"Storage Containers",4,699.00
+83,"Storage Containers",4,699.00
+93,"Storage Containers",4,699.00
+123,"Storage Containers",2,699.00
+129,"Storage Containers",4,699.00
+135,"Storage Containers",3,699.00
+143,"Storage Containers",1,699.00
+151,"Storage Containers",2,699.00
+186,"Storage Containers",1,699.00
+211,"Storage Containers",2,699.00
+223,"Storage Containers",3,699.00
+239,"Storage Containers",3,699.00
+243,"Storage Containers",3,699.00
+14,"Electric Kettle",2,1499.00
+39,"Electric Kettle",4,1499.00
+47,"Electric Kettle",3,1499.00
+59,"Electric Kettle",4,1499.00
+106,"Electric Kettle",2,1499.00
+137,"Electric Kettle",2,1499.00
+147,"Electric Kettle",1,1499.00
+150,"Electric Kettle",3,1499.00
+155,"Electric Kettle",2,1499.00
+199,"Electric Kettle",1,1499.00
+206,"Electric Kettle",2,1499.00
+223,"Electric Kettle",1,1499.00
+225,"Electric Kettle",1,1499.00
+11,"Cotton T-Shirt",3,599.00
+27,"Cotton T-Shirt",4,599.00
+30,"Cotton T-Shirt",3,599.00
+31,"Cotton T-Shirt",4,599.00
+47,"Cotton T-Shirt",1,599.00
+54,"Cotton T-Shirt",1,599.00
+59,"Cotton T-Shirt",3,599.00
+69,"Cotton T-Shirt",2,599.00
+99,"Cotton T-Shirt",4,599.00
+102,"Cotton T-Shirt",3,599.00
+111,"Cotton T-Shirt",2,599.00
+131,"Cotton T-Shirt",1,599.00
+145,"Cotton T-Shirt",2,599.00
+157,"Cotton T-Shirt",2,599.00
+160,"Cotton T-Shirt",1,599.00
+195,"Cotton T-Shirt",1,599.00
+215,"Cotton T-Shirt",2,599.00
+238,"Cotton T-Shirt",1,599.00
+56,"Casual Shirt",2,1299.00
+94,"Casual Shirt",4,1299.00
+113,"Casual Shirt",4,1299.00
+157,"Casual Shirt",4,1299.00
+158,"Casual Shirt",2,1299.00
+171,"Casual Shirt",1,1299.00
+187,"Casual Shirt",2,1299.00
+207,"Casual Shirt",3,1299.00
+243,"Casual Shirt",4,1299.00
+9,Jeans,4,1799.00
+22,Jeans,2,1799.00
+59,Jeans,2,1799.00
+71,Jeans,4,1799.00
+86,Jeans,3,1799.00
+91,Jeans,4,1799.00
+106,Jeans,2,1799.00
+163,Jeans,2,1799.00
+166,Jeans,1,1799.00
+177,Jeans,4,1799.00
+179,Jeans,4,1799.00
+186,Jeans,2,1799.00
+199,Jeans,3,1799.00
+203,Jeans,4,1799.00
+6,Hoodie,4,1499.00
+14,Hoodie,3,1499.00
+27,Hoodie,2,1499.00
+36,Hoodie,4,1499.00
+38,Hoodie,2,1499.00
+71,Hoodie,3,1499.00
+83,Hoodie,3,1499.00
+100,Hoodie,4,1499.00
+107,Hoodie,3,1499.00
+121,Hoodie,1,1499.00
+127,Hoodie,1,1499.00
+139,Hoodie,3,1499.00
+153,Hoodie,2,1499.00
+191,Hoodie,3,1499.00
+194,Hoodie,3,1499.00
+225,Hoodie,2,1499.00
+228,Hoodie,4,1499.00
+246,Hoodie,3,1499.00
+2,"Python Basics",1,499.00
+7,"Python Basics",4,499.00
+10,"Python Basics",4,499.00
+23,"Python Basics",1,499.00
+24,"Python Basics",1,499.00
+33,"Python Basics",2,499.00
+34,"Python Basics",4,499.00
+43,"Python Basics",3,499.00
+75,"Python Basics",1,499.00
+78,"Python Basics",3,499.00
+79,"Python Basics",2,499.00
+162,"Python Basics",1,499.00
+164,"Python Basics",1,499.00
+165,"Python Basics",2,499.00
+199,"Python Basics",4,499.00
+207,"Python Basics",1,499.00
+223,"Python Basics",3,499.00
+234,"Python Basics",1,499.00
+235,"Python Basics",1,499.00
+2,"Data Analytics Guide",1,699.00
+30,"Data Analytics Guide",2,699.00
+40,"Data Analytics Guide",2,699.00
+64,"Data Analytics Guide",2,699.00
+65,"Data Analytics Guide",4,699.00
+75,"Data Analytics Guide",1,699.00
+82,"Data Analytics Guide",4,699.00
+85,"Data Analytics Guide",4,699.00
+91,"Data Analytics Guide",2,699.00
+95,"Data Analytics Guide",1,699.00
+98,"Data Analytics Guide",2,699.00
+114,"Data Analytics Guide",2,699.00
+115,"Data Analytics Guide",4,699.00
+122,"Data Analytics Guide",4,699.00
+130,"Data Analytics Guide",1,699.00
+154,"Data Analytics Guide",4,699.00
+156,"Data Analytics Guide",2,699.00
+159,"Data Analytics Guide",3,699.00
+198,"Data Analytics Guide",1,699.00
+201,"Data Analytics Guide",3,699.00
+205,"Data Analytics Guide",4,699.00
+210,"Data Analytics Guide",4,699.00
+217,"Data Analytics Guide",4,699.00
+219,"Data Analytics Guide",1,699.00
+221,"Data Analytics Guide",3,699.00
+17,"SQL Handbook",1,599.00
+39,"SQL Handbook",4,599.00
+42,"SQL Handbook",1,599.00
+50,"SQL Handbook",3,599.00
+55,"SQL Handbook",4,599.00
+69,"SQL Handbook",1,599.00
+103,"SQL Handbook",3,599.00
+120,"SQL Handbook",3,599.00
+122,"SQL Handbook",2,599.00
+128,"SQL Handbook",3,599.00
+135,"SQL Handbook",4,599.00
+139,"SQL Handbook",4,599.00
+141,"SQL Handbook",4,599.00
+144,"SQL Handbook",3,599.00
+170,"SQL Handbook",3,599.00
+171,"SQL Handbook",4,599.00
+177,"SQL Handbook",1,599.00
+217,"SQL Handbook",4,599.00
+245,"SQL Handbook",4,599.00
+249,"SQL Handbook",4,599.00
+2,"Notebook Set",2,299.00
+11,"Notebook Set",4,299.00
+13,"Notebook Set",2,299.00
+26,"Notebook Set",2,299.00
+28,"Notebook Set",4,299.00
+31,"Notebook Set",2,299.00
+35,"Notebook Set",1,299.00
+52,"Notebook Set",4,299.00
+82,"Notebook Set",3,299.00
+94,"Notebook Set",3,299.00
+138,"Notebook Set",2,299.00
+142,"Notebook Set",4,299.00
+159,"Notebook Set",2,299.00
+167,"Notebook Set",3,299.00
+218,"Notebook Set",2,299.00
+219,"Notebook Set",4,299.00
+221,"Notebook Set",2,299.00
+235,"Notebook Set",1,299.00
+247,"Notebook Set",2,299.00
+20,"Ball Pen Pack",1,149.00
+23,"Ball Pen Pack",2,149.00
+54,"Ball Pen Pack",3,149.00
+103,"Ball Pen Pack",3,149.00
+106,"Ball Pen Pack",1,149.00
+131,"Ball Pen Pack",4,149.00
+138,"Ball Pen Pack",4,149.00
+185,"Ball Pen Pack",2,149.00
+190,"Ball Pen Pack",1,149.00
+195,"Ball Pen Pack",3,149.00
+220,"Ball Pen Pack",1,149.00
+58,"Desk Organizer",4,499.00
+63,"Desk Organizer",4,499.00
+71,"Desk Organizer",4,499.00
+123,"Desk Organizer",2,499.00
+132,"Desk Organizer",2,499.00
+134,"Desk Organizer",2,499.00
+151,"Desk Organizer",3,499.00
+163,"Desk Organizer",4,499.00
+183,"Desk Organizer",1,499.00
+188,"Desk Organizer",2,499.00
+190,"Desk Organizer",1,499.00
+198,"Desk Organizer",2,499.00
+232,"Desk Organizer",2,499.00
+33,"Yoga Mat",1,999.00
+35,"Yoga Mat",2,999.00
+37,"Yoga Mat",1,999.00
+62,"Yoga Mat",2,999.00
+109,"Yoga Mat",4,999.00
+119,"Yoga Mat",1,999.00
+121,"Yoga Mat",1,999.00
+123,"Yoga Mat",1,999.00
+174,"Yoga Mat",2,999.00
+182,"Yoga Mat",2,999.00
+183,"Yoga Mat",1,999.00
+192,"Yoga Mat",3,999.00
+213,"Yoga Mat",4,999.00
+222,"Yoga Mat",2,999.00
+246,"Yoga Mat",1,999.00
+247,"Yoga Mat",2,999.00
+13,"Resistance Bands",1,599.00
+14,"Resistance Bands",4,599.00
+53,"Resistance Bands",1,599.00
+75,"Resistance Bands",2,599.00
+80,"Resistance Bands",4,599.00
+90,"Resistance Bands",4,599.00
+139,"Resistance Bands",4,599.00
+143,"Resistance Bands",1,599.00
+159,"Resistance Bands",3,599.00
+166,"Resistance Bands",4,599.00
+169,"Resistance Bands",2,599.00
+181,"Resistance Bands",2,599.00
+197,"Resistance Bands",2,599.00
+222,"Resistance Bands",2,599.00
+226,"Resistance Bands",4,599.00
+238,"Resistance Bands",2,599.00
+247,"Resistance Bands",4,599.00
+15,Football,3,899.00
+16,Football,1,899.00
+27,Football,2,899.00
+87,Football,2,899.00
+129,Football,3,899.00
+153,Football,2,899.00
+154,Football,1,899.00
+163,Football,2,899.00
+167,Football,2,899.00
+174,Football,3,899.00
+231,Football,3,899.00
+21,"Skipping Rope",4,299.00
+26,"Skipping Rope",2,299.00
+27,"Skipping Rope",2,299.00
+43,"Skipping Rope",3,299.00
+59,"Skipping Rope",3,299.00
+63,"Skipping Rope",3,299.00
+73,"Skipping Rope",3,299.00
+130,"Skipping Rope",2,299.00
+149,"Skipping Rope",3,299.00
+151,"Skipping Rope",4,299.00
+179,"Skipping Rope",4,299.00
+15,"Face Wash",4,349.00
+19,"Face Wash",3,349.00
+25,"Face Wash",1,349.00
+31,"Face Wash",4,349.00
+49,"Face Wash",4,349.00
+102,"Face Wash",2,349.00
+103,"Face Wash",2,349.00
+161,"Face Wash",1,349.00
+175,"Face Wash",1,349.00
+187,"Face Wash",2,349.00
+203,"Face Wash",1,349.00
+224,"Face Wash",3,349.00
+229,"Face Wash",1,349.00
+231,"Face Wash",2,349.00
+233,"Face Wash",4,349.00
+237,"Face Wash",1,349.00
+245,"Face Wash",1,349.00
+247,"Face Wash",4,349.00
+35,Moisturizer,4,499.00
+38,Moisturizer,4,499.00
+43,Moisturizer,4,499.00
+72,Moisturizer,4,499.00
+90,Moisturizer,3,499.00
+101,Moisturizer,1,499.00
+115,Moisturizer,3,499.00
+122,Moisturizer,4,499.00
+166,Moisturizer,3,499.00
+168,Moisturizer,4,499.00
+184,Moisturizer,4,499.00
+189,Moisturizer,1,499.00
+205,Moisturizer,1,499.00
+238,Moisturizer,3,499.00
+241,Moisturizer,1,499.00
+10,Sunscreen,3,599.00
+86,Sunscreen,4,599.00
+87,Sunscreen,3,599.00
+99,Sunscreen,1,599.00
+118,Sunscreen,1,599.00
+155,Sunscreen,1,599.00
+158,Sunscreen,3,599.00
+159,Sunscreen,1,599.00
+183,Sunscreen,2,599.00
+186,Sunscreen,1,599.00
+203,Sunscreen,4,599.00
+226,Sunscreen,4,599.00
+227,Sunscreen,2,599.00
+229,Sunscreen,2,599.00
+233,Sunscreen,3,599.00
+248,Sunscreen,1,599.00
+5,Shampoo,3,399.00
+12,Shampoo,2,399.00
+42,Shampoo,2,399.00
+47,Shampoo,3,399.00
+54,Shampoo,1,399.00
+70,Shampoo,2,399.00
+87,Shampoo,2,399.00
+93,Shampoo,4,399.00
+104,Shampoo,2,399.00
+142,Shampoo,1,399.00
+146,Shampoo,1,399.00
+150,Shampoo,2,399.00
+173,Shampoo,4,399.00
+174,Shampoo,2,399.00
+178,Shampoo,1,399.00
+180,Shampoo,2,399.00
+191,Shampoo,2,399.00
+207,Shampoo,1,399.00
+214,Shampoo,2,399.00
+235,Shampoo,4,399.00
+243,Shampoo,1,399.00
+10,"Puzzle Game",3,699.00
+73,"Puzzle Game",1,699.00
+74,"Puzzle Game",2,699.00
+92,"Puzzle Game",3,699.00
+95,"Puzzle Game",4,699.00
+131,"Puzzle Game",4,699.00
+145,"Puzzle Game",1,699.00
+193,"Puzzle Game",1,699.00
+194,"Puzzle Game",1,699.00
+213,"Puzzle Game",1,699.00
+215,"Puzzle Game",3,699.00
+216,"Puzzle Game",3,699.00
+219,"Puzzle Game",4,699.00
+18,"Building Blocks",3,999.00
+26,"Building Blocks",3,999.00
+31,"Building Blocks",4,999.00
+39,"Building Blocks",3,999.00
+50,"Building Blocks",2,999.00
+55,"Building Blocks",3,999.00
+88,"Building Blocks",4,999.00
+94,"Building Blocks",4,999.00
+103,"Building Blocks",1,999.00
+123,"Building Blocks",1,999.00
+125,"Building Blocks",2,999.00
+163,"Building Blocks",4,999.00
+193,"Building Blocks",1,999.00
+202,"Building Blocks",4,999.00
+208,"Building Blocks",4,999.00
+210,"Building Blocks",4,999.00
+211,"Building Blocks",4,999.00
+227,"Building Blocks",4,999.00
+239,"Building Blocks",3,999.00
+243,"Building Blocks",1,999.00
+246,"Building Blocks",4,999.00
+67,"Board Game",3,1199.00
+85,"Board Game",2,1199.00
+86,"Board Game",3,1199.00
+99,"Board Game",3,1199.00
+110,"Board Game",1,1199.00
+162,"Board Game",4,1199.00
+195,"Board Game",4,1199.00
+201,"Board Game",3,1199.00
+215,"Board Game",3,1199.00
+231,"Board Game",1,1199.00
+250,"Board Game",3,1199.00
+38,"Plush Toy",1,499.00
+45,"Plush Toy",4,499.00
+62,"Plush Toy",2,499.00
+66,"Plush Toy",2,499.00
+82,"Plush Toy",2,499.00
+99,"Plush Toy",3,499.00
+105,"Plush Toy",4,499.00
+140,"Plush Toy",2,499.00
+204,"Plush Toy",2,499.00
+218,"Plush Toy",2,499.00
+235,"Plush Toy",1,499.00
+236,"Plush Toy",2,499.00
+7,Webcam,3,2299.00
+45,Webcam,4,2299.00
+55,Webcam,1,2299.00
+57,Webcam,4,2299.00
+58,Webcam,2,2299.00
+81,Webcam,1,2299.00
+111,Webcam,2,2299.00
+112,Webcam,3,2299.00
+127,Webcam,1,2299.00
+139,Webcam,1,2299.00
+167,Webcam,1,2299.00
+175,Webcam,3,2299.00
+183,Webcam,3,2299.00
+194,Webcam,3,2299.00
+196,Webcam,3,2299.00
+214,Webcam,2,2299.00
+50,"Laptop Stand",3,899.00
+61,"Laptop Stand",1,899.00
+70,"Laptop Stand",2,899.00
+74,"Laptop Stand",2,899.00
+111,"Laptop Stand",4,899.00
+119,"Laptop Stand",1,899.00
+133,"Laptop Stand",2,899.00
+179,"Laptop Stand",3,899.00
+207,"Laptop Stand",2,899.00
+211,"Laptop Stand",1,899.00
+218,"Laptop Stand",3,899.00
+3,"Travel Backpack",2,1999.00
+9,"Travel Backpack",3,1999.00
+18,"Travel Backpack",1,1999.00
+30,"Travel Backpack",4,1999.00
+41,"Travel Backpack",3,1999.00
+51,"Travel Backpack",3,1999.00
+60,"Travel Backpack",1,1999.00
+67,"Travel Backpack",1,1999.00
+71,"Travel Backpack",1,1999.00
+83,"Travel Backpack",1,1999.00
+91,"Travel Backpack",3,1999.00
+97,"Travel Backpack",3,1999.00
+107,"Travel Backpack",3,1999.00
+127,"Travel Backpack",1,1999.00
+131,"Travel Backpack",3,1999.00
+147,"Travel Backpack",3,1999.00
+169,"Travel Backpack",2,1999.00
+179,"Travel Backpack",1,1999.00
+222,"Travel Backpack",1,1999.00
+227,"Travel Backpack",4,1999.00
+234,"Travel Backpack",3,1999.00
+239,"Travel Backpack",3,1999.00
+250,"Travel Backpack",1,1999.00
+8,Cookbook,2,549.00
+19,Cookbook,4,549.00
+32,Cookbook,2,549.00
+41,Cookbook,3,549.00
+51,Cookbook,1,549.00
+68,Cookbook,2,549.00
+77,Cookbook,4,549.00
+95,Cookbook,4,549.00
+105,Cookbook,3,549.00
+134,Cookbook,1,549.00
+137,Cookbook,3,549.00
+146,Cookbook,4,549.00
+150,Cookbook,4,549.00
+155,Cookbook,1,549.00
+185,Cookbook,4,549.00
+189,Cookbook,4,549.00
+209,Cookbook,4,549.00
+211,Cookbook,4,549.00
+215,Cookbook,1,549.00
+22,"Dumbbell Pair",1,1599.00
+37,"Dumbbell Pair",4,1599.00
+66,"Dumbbell Pair",1,1599.00
+83,"Dumbbell Pair",1,1599.00
+84,"Dumbbell Pair",3,1599.00
+115,"Dumbbell Pair",4,1599.00
+119,"Dumbbell Pair",3,1599.00
+126,"Dumbbell Pair",2,1599.00
+176,"Dumbbell Pair",3,1599.00
+187,"Dumbbell Pair",1,1599.00
+203,"Dumbbell Pair",3,1599.00
+230,"Dumbbell Pair",3,1599.00
+242,"Dumbbell Pair",1,1599.00
+4,"Hair Serum",4,649.00
+11,"Hair Serum",3,649.00
+42,"Hair Serum",3,649.00
+43,"Hair Serum",3,649.00
+77,"Hair Serum",1,649.00
+78,"Hair Serum",3,649.00
+107,"Hair Serum",1,649.00
+110,"Hair Serum",3,649.00
+116,"Hair Serum",4,649.00
+119,"Hair Serum",3,649.00
+149,"Hair Serum",2,649.00
+171,"Hair Serum",4,649.00
+191,"Hair Serum",1,649.00
+230,"Hair Serum",2,649.00
+241,"Hair Serum",2,649.00
+7,"Coloring Book",2,249.00
+17,"Coloring Book",2,249.00
+29,"Coloring Book",3,249.00
+47,"Coloring Book",3,249.00
+49,"Coloring Book",3,249.00
+58,"Coloring Book",1,249.00
+62,"Coloring Book",3,249.00
+70,"Coloring Book",4,249.00
+114,"Coloring Book",4,249.00
+117,"Coloring Book",2,249.00
+138,"Coloring Book",1,249.00
+173,"Coloring Book",2,249.00
+175,"Coloring Book",4,249.00
+191,"Coloring Book",3,249.00
+212,"Coloring Book",1,249.00
+234,"Coloring Book",4,249.00
+21,"Printer Paper",3,399.00
+118,"Printer Paper",4,399.00
+126,"Printer Paper",4,399.00
+133,"Printer Paper",3,399.00
+155,"Printer Paper",3,399.00
+182,"Printer Paper",4,399.00
+187,"Printer Paper",3,399.00
+197,"Printer Paper",3,399.00
+202,"Printer Paper",4,399.00
+214,"Printer Paper",4,399.00
+239,"Printer Paper",3,399.00

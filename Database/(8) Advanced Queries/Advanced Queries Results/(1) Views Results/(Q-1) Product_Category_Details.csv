@@ -1,0 +1,41 @@
+product_id,product_name,category_name,unit_price,unit_cost,stock_quantity,product_status
+25,"Face Wash",Beauty,349.00,140.00,95,ACTIVE
+26,Moisturizer,Beauty,499.00,210.00,12,ACTIVE
+27,Sunscreen,Beauty,599.00,260.00,19,ACTIVE
+28,Shampoo,Beauty,399.00,170.00,26,ACTIVE
+38,"Hair Serum",Beauty,649.00,280.00,96,ACTIVE
+15,"Python Basics",Books,499.00,220.00,25,ACTIVE
+16,"Data Analytics Guide",Books,699.00,310.00,32,ACTIVE
+17,"SQL Handbook",Books,599.00,260.00,39,ACTIVE
+36,Cookbook,Books,549.00,240.00,82,ACTIVE
+11,"Cotton T-Shirt",Clothing,599.00,250.00,87,INACTIVE
+12,"Casual Shirt",Clothing,1299.00,650.00,94,ACTIVE
+13,Jeans,Clothing,1799.00,950.00,11,ACTIVE
+14,Hoodie,Clothing,1499.00,800.00,18,ACTIVE
+35,"Travel Backpack",Clothing,1999.00,1050.00,75,ACTIVE
+1,"Wireless Mouse",Electronics,799.00,420.00,17,ACTIVE
+2,"Bluetooth Speaker",Electronics,2499.00,1450.00,24,ACTIVE
+3,"USB-C Hub",Electronics,1899.00,1050.00,31,ACTIVE
+4,"Mechanical Keyboard",Electronics,3499.00,2200.00,38,ACTIVE
+5,"Power Bank",Electronics,1599.00,900.00,45,ACTIVE
+6,"Wired Earphones",Electronics,499.00,210.00,52,ACTIVE
+33,Webcam,Electronics,2299.00,1300.00,61,INACTIVE
+7,"LED Desk Lamp","Home & Kitchen",1199.00,620.00,59,ACTIVE
+8,"Water Bottle","Home & Kitchen",399.00,150.00,66,ACTIVE
+9,"Storage Containers","Home & Kitchen",699.00,330.00,73,ACTIVE
+10,"Electric Kettle","Home & Kitchen",1499.00,850.00,80,ACTIVE
+34,"Laptop Stand","Home & Kitchen",899.00,430.00,68,ACTIVE
+18,"Notebook Set","Office Supplies",299.00,110.00,46,ACTIVE
+19,"Ball Pen Pack","Office Supplies",149.00,45.00,53,ACTIVE
+20,"Desk Organizer","Office Supplies",499.00,220.00,60,ACTIVE
+40,"Printer Paper","Office Supplies",399.00,210.00,20,ACTIVE
+21,"Yoga Mat",Sports,999.00,480.00,67,ACTIVE
+22,"Resistance Bands",Sports,599.00,240.00,74,INACTIVE
+23,Football,Sports,899.00,430.00,81,ACTIVE
+24,"Skipping Rope",Sports,299.00,100.00,88,ACTIVE
+37,"Dumbbell Pair",Sports,1599.00,900.00,89,ACTIVE
+29,"Puzzle Game",Toys,699.00,320.00,33,ACTIVE
+30,"Building Blocks",Toys,999.00,520.00,40,ACTIVE
+31,"Board Game",Toys,1199.00,610.00,47,ACTIVE
+32,"Plush Toy",Toys,499.00,190.00,54,ACTIVE
+39,"Coloring Book",Toys,249.00,90.00,13,ACTIVE

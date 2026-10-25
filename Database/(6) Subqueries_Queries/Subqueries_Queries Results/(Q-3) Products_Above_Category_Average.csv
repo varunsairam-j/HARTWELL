@@ -1,0 +1,21 @@
+Product_ID,Product_Name,Category_ID,Unit_Price
+4,"Mechanical Keyboard",1,3499.00
+2,"Bluetooth Speaker",1,2499.00
+33,Webcam,1,2299.00
+3,"USB-C Hub",1,1899.00
+10,"Electric Kettle",2,1499.00
+7,"LED Desk Lamp",2,1199.00
+35,"Travel Backpack",3,1999.00
+13,Jeans,3,1799.00
+14,Hoodie,3,1499.00
+16,"Data Analytics Guide",4,699.00
+17,"SQL Handbook",4,599.00
+37,"Dumbbell Pair",5,1599.00
+21,"Yoga Mat",5,999.00
+23,Football,5,899.00
+38,"Hair Serum",6,649.00
+27,Sunscreen,6,599.00
+31,"Board Game",7,1199.00
+30,"Building Blocks",7,999.00
+20,"Desk Organizer",8,499.00
+40,"Printer Paper",8,399.00

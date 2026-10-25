@@ -1,0 +1,626 @@
+Order_ID,Customer_Name,Product_Name,Quantity,Unit_Price,Discount,Net_Line_Value
+1,"Manoj Kumar","Water Bottle",3,399.00,0.00,1197.00
+1,"Manoj Kumar","Bluetooth Speaker",2,2499.00,0.00,4998.00
+2,"Sanjay Rao","Notebook Set",2,299.00,29.90,568.10
+2,"Sanjay Rao","Data Analytics Guide",1,699.00,0.00,699.00
+2,"Sanjay Rao","Python Basics",1,499.00,49.90,449.10
+3,"Aarav Reddy","Storage Containers",2,699.00,0.00,1398.00
+3,"Aarav Reddy","LED Desk Lamp",1,1199.00,59.95,1139.05
+3,"Aarav Reddy","Travel Backpack",2,1999.00,199.90,3798.10
+3,"Aarav Reddy","Wired Earphones",2,499.00,0.00,998.00
+4,"Harini Shetty","Hair Serum",4,649.00,0.00,2596.00
+5,"Pranav Bose",Shampoo,3,399.00,0.00,1197.00
+5,"Pranav Bose","USB-C Hub",3,1899.00,189.90,5507.10
+6,"Suresh Pillai","Bluetooth Speaker",2,2499.00,249.90,4748.10
+6,"Suresh Pillai","Wired Earphones",3,499.00,0.00,1497.00
+6,"Suresh Pillai",Hoodie,4,1499.00,149.90,5846.10
+7,"Arjun Jain","Python Basics",4,499.00,24.95,1971.05
+7,"Arjun Jain",Webcam,3,2299.00,114.95,6782.05
+7,"Arjun Jain","Coloring Book",2,249.00,12.45,485.55
+7,"Arjun Jain","Bluetooth Speaker",2,2499.00,0.00,4998.00
+8,"Kavya Kulkarni",Cookbook,2,549.00,54.90,1043.10
+9,"Riya Chowdhury",Jeans,4,1799.00,89.95,7106.05
+9,"Riya Chowdhury","Travel Backpack",3,1999.00,199.90,5797.10
+10,"Varsha Nair",Sunscreen,3,599.00,29.95,1767.05
+10,"Varsha Nair","Python Basics",4,499.00,24.95,1971.05
+10,"Varsha Nair","Puzzle Game",3,699.00,0.00,2097.00
+11,"Divya Joshi","Hair Serum",3,649.00,32.45,1914.55
+11,"Divya Joshi","Notebook Set",4,299.00,29.90,1166.10
+11,"Divya Joshi","Wireless Mouse",4,799.00,0.00,3196.00
+11,"Divya Joshi","Cotton T-Shirt",3,599.00,29.95,1767.05
+12,"Meera Mishra",Shampoo,2,399.00,19.95,778.05
+13,"Shreya Das","Resistance Bands",1,599.00,59.90,539.10
+13,"Shreya Das","Notebook Set",2,299.00,14.95,583.05
+14,"Aditi Iyer","Electric Kettle",2,1499.00,0.00,2998.00
+14,"Aditi Iyer",Hoodie,3,1499.00,74.95,4422.05
+14,"Aditi Iyer","Resistance Bands",4,599.00,0.00,2396.00
+15,"Ishaan Verma","LED Desk Lamp",4,1199.00,59.95,4736.05
+15,"Ishaan Verma","Wired Earphones",4,499.00,0.00,1996.00
+15,"Ishaan Verma","Face Wash",4,349.00,17.45,1378.55
+15,"Ishaan Verma",Football,3,899.00,89.90,2607.10
+16,"Priya Naidu",Football,1,899.00,0.00,899.00
+17,"Tanvi Gupta","Coloring Book",2,249.00,24.90,473.10
+17,"Tanvi Gupta","SQL Handbook",1,599.00,29.95,569.05
+18,"Bhavana Singh","USB-C Hub",3,1899.00,0.00,5697.00
+18,"Bhavana Singh","Building Blocks",3,999.00,0.00,2997.00
+18,"Bhavana Singh","Travel Backpack",1,1999.00,199.90,1799.10
+19,"Kiran Patel","Water Bottle",1,399.00,0.00,399.00
+19,"Kiran Patel","Face Wash",3,349.00,34.90,1012.10
+19,"Kiran Patel","Wired Earphones",1,499.00,24.95,474.05
+19,"Kiran Patel",Cookbook,4,549.00,27.45,2168.55
+20,"Sahana Sharma","Ball Pen Pack",1,149.00,0.00,149.00
+21,"Vijay Kumar","Printer Paper",3,399.00,19.95,1177.05
+21,"Vijay Kumar","Skipping Rope",4,299.00,0.00,1196.00
+22,"Farhan Rao","Dumbbell Pair",1,1599.00,159.90,1439.10
+22,"Farhan Rao",Jeans,2,1799.00,179.90,3418.10
+22,"Farhan Rao","Power Bank",3,1599.00,0.00,4797.00
+23,"Nikhil Reddy","USB-C Hub",4,1899.00,189.90,7406.10
+23,"Nikhil Reddy","Python Basics",1,499.00,49.90,449.10
+23,"Nikhil Reddy","Ball Pen Pack",2,149.00,0.00,298.00
+23,"Nikhil Reddy","Wired Earphones",2,499.00,49.90,948.10
+24,"Siddharth Shetty","Python Basics",1,499.00,0.00,499.00
+25,"Akash Bose","LED Desk Lamp",2,1199.00,119.90,2278.10
+25,"Akash Bose","Face Wash",1,349.00,34.90,314.10
+26,"Jaya Pillai","Notebook Set",2,299.00,29.90,568.10
+26,"Jaya Pillai","Building Blocks",3,999.00,99.90,2897.10
+26,"Jaya Pillai","Skipping Rope",2,299.00,29.90,568.10
+27,"Rahul Jain","Cotton T-Shirt",4,599.00,59.90,2336.10
+27,"Rahul Jain","Skipping Rope",2,299.00,0.00,598.00
+27,"Rahul Jain",Football,2,899.00,89.90,1708.10
+27,"Rahul Jain",Hoodie,2,1499.00,149.90,2848.10
+28,"Teja Kulkarni","Notebook Set",4,299.00,14.95,1181.05
+29,"Charan Chowdhury","Power Bank",4,1599.00,79.95,6316.05
+29,"Charan Chowdhury","Coloring Book",3,249.00,24.90,722.10
+30,"Lakshmi Nair","Cotton T-Shirt",3,599.00,59.90,1737.10
+30,"Lakshmi Nair","Travel Backpack",4,1999.00,199.90,7796.10
+30,"Lakshmi Nair","Data Analytics Guide",2,699.00,34.95,1363.05
+31,"Sai Joshi","Cotton T-Shirt",4,599.00,0.00,2396.00
+31,"Sai Joshi","Building Blocks",4,999.00,49.95,3946.05
+31,"Sai Joshi","Face Wash",4,349.00,34.90,1361.10
+31,"Sai Joshi","Notebook Set",2,299.00,14.95,583.05
+32,"Yamini Mishra",Cookbook,2,549.00,54.90,1043.10
+33,"Gautam Das","Python Basics",2,499.00,0.00,998.00
+33,"Gautam Das","Yoga Mat",1,999.00,0.00,999.00
+34,"Pooja Iyer","Mechanical Keyboard",4,3499.00,349.90,13646.10
+34,"Pooja Iyer","Python Basics",4,499.00,24.95,1971.05
+34,"Pooja Iyer","USB-C Hub",1,1899.00,94.95,1804.05
+35,"Sneha Verma","Yoga Mat",2,999.00,99.90,1898.10
+35,"Sneha Verma",Moisturizer,4,499.00,24.95,1971.05
+35,"Sneha Verma","Notebook Set",1,299.00,29.90,269.10
+35,"Sneha Verma","Power Bank",1,1599.00,79.95,1519.05
+36,"Ananya Naidu",Hoodie,4,1499.00,149.90,5846.10
+37,"Karthik Gupta","Dumbbell Pair",4,1599.00,159.90,6236.10
+37,"Karthik Gupta","Yoga Mat",1,999.00,49.95,949.05
+38,"Ravi Singh",Hoodie,2,1499.00,74.95,2923.05
+38,"Ravi Singh","Plush Toy",1,499.00,24.95,474.05
+38,"Ravi Singh",Moisturizer,4,499.00,24.95,1971.05
+39,"Uday Patel","Building Blocks",3,999.00,0.00,2997.00
+39,"Uday Patel","Electric Kettle",4,1499.00,74.95,5921.05
+39,"Uday Patel","SQL Handbook",4,599.00,59.90,2336.10
+39,"Uday Patel","Storage Containers",1,699.00,0.00,699.00
+40,"Deepa Sharma","Data Analytics Guide",2,699.00,69.90,1328.10
+41,"Manoj Kumar",Cookbook,3,549.00,54.90,1592.10
+41,"Manoj Kumar","Travel Backpack",3,1999.00,99.95,5897.05
+42,"Sanjay Rao","SQL Handbook",1,599.00,59.90,539.10
+42,"Sanjay Rao","Hair Serum",3,649.00,64.90,1882.10
+42,"Sanjay Rao",Shampoo,2,399.00,19.95,778.05
+43,"Aarav Reddy","Hair Serum",3,649.00,0.00,1947.00
+43,"Aarav Reddy",Moisturizer,4,499.00,0.00,1996.00
+43,"Aarav Reddy","Skipping Rope",3,299.00,14.95,882.05
+43,"Aarav Reddy","Python Basics",3,499.00,24.95,1472.05
+44,"Harini Shetty","Storage Containers",3,699.00,69.90,2027.10
+45,"Pranav Bose",Webcam,4,2299.00,0.00,9196.00
+45,"Pranav Bose","Plush Toy",4,499.00,49.90,1946.10
+46,"Suresh Pillai","Wired Earphones",2,499.00,24.95,973.05
+46,"Suresh Pillai","Mechanical Keyboard",1,3499.00,349.90,3149.10
+46,"Suresh Pillai","Water Bottle",2,399.00,0.00,798.00
+47,"Arjun Jain","Electric Kettle",3,1499.00,0.00,4497.00
+47,"Arjun Jain","Cotton T-Shirt",1,599.00,29.95,569.05
+47,"Arjun Jain",Shampoo,3,399.00,0.00,1197.00
+47,"Arjun Jain","Coloring Book",3,249.00,24.90,722.10
+48,"Kavya Kulkarni","Power Bank",3,1599.00,159.90,4637.10
+49,"Riya Chowdhury","Face Wash",4,349.00,34.90,1361.10
+49,"Riya Chowdhury","Coloring Book",3,249.00,12.45,734.55
+50,"Varsha Nair","Building Blocks",2,999.00,99.90,1898.10
+50,"Varsha Nair","Laptop Stand",3,899.00,0.00,2697.00
+50,"Varsha Nair","SQL Handbook",3,599.00,29.95,1767.05
+51,"Divya Joshi",Cookbook,1,549.00,0.00,549.00
+51,"Divya Joshi","Wireless Mouse",3,799.00,39.95,2357.05
+51,"Divya Joshi","Water Bottle",3,399.00,39.90,1157.10
+51,"Divya Joshi","Travel Backpack",3,1999.00,199.90,5797.10
+52,"Meera Mishra","Notebook Set",4,299.00,14.95,1181.05
+53,"Shreya Das","Resistance Bands",1,599.00,0.00,599.00
+53,"Shreya Das","Water Bottle",4,399.00,19.95,1576.05
+54,"Aditi Iyer","Ball Pen Pack",3,149.00,7.45,439.55
+54,"Aditi Iyer",Shampoo,1,399.00,19.95,379.05
+54,"Aditi Iyer","Cotton T-Shirt",1,599.00,59.90,539.10
+55,"Ishaan Verma","Building Blocks",3,999.00,49.95,2947.05
+55,"Ishaan Verma","Wireless Mouse",3,799.00,79.90,2317.10
+55,"Ishaan Verma","SQL Handbook",4,599.00,0.00,2396.00
+55,"Ishaan Verma",Webcam,1,2299.00,114.95,2184.05
+56,"Priya Naidu","Casual Shirt",2,1299.00,129.90,2468.10
+57,"Tanvi Gupta",Webcam,4,2299.00,0.00,9196.00
+57,"Tanvi Gupta","LED Desk Lamp",3,1199.00,59.95,3537.05
+58,"Bhavana Singh","Desk Organizer",4,499.00,0.00,1996.00
+58,"Bhavana Singh",Webcam,2,2299.00,114.95,4483.05
+58,"Bhavana Singh","Coloring Book",1,249.00,12.45,236.55
+59,"Kiran Patel",Jeans,2,1799.00,0.00,3598.00
+59,"Kiran Patel","Electric Kettle",4,1499.00,0.00,5996.00
+59,"Kiran Patel","Skipping Rope",3,299.00,29.90,867.10
+59,"Kiran Patel","Cotton T-Shirt",3,599.00,29.95,1767.05
+60,"Sahana Sharma","Travel Backpack",1,1999.00,199.90,1799.10
+61,"Vijay Kumar","Laptop Stand",1,899.00,89.90,809.10
+61,"Vijay Kumar","Wireless Mouse",1,799.00,79.90,719.10
+62,"Farhan Rao","Coloring Book",3,249.00,24.90,722.10
+62,"Farhan Rao","Yoga Mat",2,999.00,99.90,1898.10
+62,"Farhan Rao","Plush Toy",2,499.00,24.95,973.05
+63,"Nikhil Reddy","Bluetooth Speaker",3,2499.00,249.90,7247.10
+63,"Nikhil Reddy","Water Bottle",2,399.00,39.90,758.10
+63,"Nikhil Reddy","Skipping Rope",3,299.00,0.00,897.00
+63,"Nikhil Reddy","Desk Organizer",4,499.00,49.90,1946.10
+64,"Siddharth Shetty","Data Analytics Guide",2,699.00,69.90,1328.10
+65,"Akash Bose","Mechanical Keyboard",3,3499.00,0.00,10497.00
+65,"Akash Bose","Data Analytics Guide",4,699.00,0.00,2796.00
+66,"Jaya Pillai","Dumbbell Pair",1,1599.00,79.95,1519.05
+66,"Jaya Pillai","Wired Earphones",3,499.00,0.00,1497.00
+66,"Jaya Pillai","Plush Toy",2,499.00,49.90,948.10
+67,"Rahul Jain","Power Bank",2,1599.00,0.00,3198.00
+67,"Rahul Jain","Travel Backpack",1,1999.00,0.00,1999.00
+67,"Rahul Jain","Storage Containers",4,699.00,34.95,2761.05
+67,"Rahul Jain","Board Game",3,1199.00,119.90,3477.10
+68,"Teja Kulkarni",Cookbook,2,549.00,54.90,1043.10
+69,"Charan Chowdhury","Cotton T-Shirt",2,599.00,59.90,1138.10
+69,"Charan Chowdhury","SQL Handbook",1,599.00,59.90,539.10
+70,"Lakshmi Nair","Laptop Stand",2,899.00,89.90,1708.10
+70,"Lakshmi Nair","Coloring Book",4,249.00,12.45,983.55
+70,"Lakshmi Nair",Shampoo,2,399.00,39.90,758.10
+71,"Sai Joshi",Hoodie,3,1499.00,74.95,4422.05
+71,"Sai Joshi","Travel Backpack",1,1999.00,99.95,1899.05
+71,"Sai Joshi",Jeans,4,1799.00,0.00,7196.00
+71,"Sai Joshi","Desk Organizer",4,499.00,24.95,1971.05
+72,"Yamini Mishra",Moisturizer,4,499.00,49.90,1946.10
+73,"Gautam Das","Skipping Rope",3,299.00,14.95,882.05
+73,"Gautam Das","Puzzle Game",1,699.00,0.00,699.00
+74,"Pooja Iyer","Laptop Stand",2,899.00,0.00,1798.00
+74,"Pooja Iyer","Puzzle Game",2,699.00,34.95,1363.05
+74,"Pooja Iyer","Water Bottle",2,399.00,19.95,778.05
+75,"Sneha Verma","Data Analytics Guide",1,699.00,34.95,664.05
+75,"Sneha Verma","Python Basics",1,499.00,0.00,499.00
+75,"Sneha Verma","Power Bank",4,1599.00,159.90,6236.10
+75,"Sneha Verma","Resistance Bands",2,599.00,29.95,1168.05
+76,"Ananya Naidu","Bluetooth Speaker",4,2499.00,0.00,9996.00
+77,"Karthik Gupta","Hair Serum",1,649.00,32.45,616.55
+77,"Karthik Gupta",Cookbook,4,549.00,54.90,2141.10
+78,"Ravi Singh","Python Basics",3,499.00,0.00,1497.00
+78,"Ravi Singh","Hair Serum",3,649.00,64.90,1882.10
+78,"Ravi Singh","Wireless Mouse",3,799.00,39.95,2357.05
+79,"Uday Patel","Power Bank",2,1599.00,0.00,3198.00
+79,"Uday Patel","Mechanical Keyboard",2,3499.00,349.90,6648.10
+79,"Uday Patel","Python Basics",2,499.00,24.95,973.05
+79,"Uday Patel","USB-C Hub",3,1899.00,94.95,5602.05
+80,"Deepa Sharma","Resistance Bands",4,599.00,0.00,2396.00
+81,"Manoj Kumar","Power Bank",4,1599.00,159.90,6236.10
+81,"Manoj Kumar",Webcam,1,2299.00,0.00,2299.00
+82,"Sanjay Rao","Data Analytics Guide",4,699.00,69.90,2726.10
+82,"Sanjay Rao","Notebook Set",3,299.00,14.95,882.05
+82,"Sanjay Rao","Plush Toy",2,499.00,0.00,998.00
+83,"Aarav Reddy",Hoodie,3,1499.00,74.95,4422.05
+83,"Aarav Reddy","Travel Backpack",1,1999.00,99.95,1899.05
+83,"Aarav Reddy","Storage Containers",4,699.00,69.90,2726.10
+83,"Aarav Reddy","Dumbbell Pair",1,1599.00,0.00,1599.00
+84,"Harini Shetty","Dumbbell Pair",3,1599.00,79.95,4717.05
+85,"Pranav Bose","Board Game",2,1199.00,119.90,2278.10
+85,"Pranav Bose","Data Analytics Guide",4,699.00,69.90,2726.10
+86,"Suresh Pillai","Board Game",3,1199.00,0.00,3597.00
+86,"Suresh Pillai",Sunscreen,4,599.00,59.90,2336.10
+86,"Suresh Pillai",Jeans,3,1799.00,0.00,5397.00
+87,"Arjun Jain","LED Desk Lamp",4,1199.00,59.95,4736.05
+87,"Arjun Jain",Shampoo,2,399.00,19.95,778.05
+87,"Arjun Jain",Football,2,899.00,89.90,1708.10
+87,"Arjun Jain",Sunscreen,3,599.00,0.00,1797.00
+88,"Kavya Kulkarni","Building Blocks",4,999.00,49.95,3946.05
+89,"Riya Chowdhury","Mechanical Keyboard",3,3499.00,0.00,10497.00
+89,"Riya Chowdhury","LED Desk Lamp",3,1199.00,0.00,3597.00
+90,"Varsha Nair","Mechanical Keyboard",4,3499.00,174.95,13821.05
+90,"Varsha Nair",Moisturizer,3,499.00,49.90,1447.10
+90,"Varsha Nair","Resistance Bands",4,599.00,29.95,2366.05
+91,"Divya Joshi","LED Desk Lamp",4,1199.00,119.90,4676.10
+91,"Divya Joshi","Data Analytics Guide",2,699.00,69.90,1328.10
+91,"Divya Joshi",Jeans,4,1799.00,179.90,7016.10
+91,"Divya Joshi","Travel Backpack",3,1999.00,0.00,5997.00
+92,"Meera Mishra","Puzzle Game",3,699.00,34.95,2062.05
+93,"Shreya Das","Storage Containers",4,699.00,0.00,2796.00
+93,"Shreya Das",Shampoo,4,399.00,19.95,1576.05
+94,"Aditi Iyer","Casual Shirt",4,1299.00,64.95,5131.05
+94,"Aditi Iyer","Notebook Set",3,299.00,14.95,882.05
+94,"Aditi Iyer","Building Blocks",4,999.00,49.95,3946.05
+95,"Ishaan Verma","Data Analytics Guide",1,699.00,0.00,699.00
+95,"Ishaan Verma","Power Bank",3,1599.00,79.95,4717.05
+95,"Ishaan Verma","Puzzle Game",4,699.00,34.95,2761.05
+95,"Ishaan Verma",Cookbook,4,549.00,54.90,2141.10
+96,"Priya Naidu","LED Desk Lamp",1,1199.00,59.95,1139.05
+97,"Tanvi Gupta","Mechanical Keyboard",3,3499.00,349.90,10147.10
+97,"Tanvi Gupta","Travel Backpack",3,1999.00,0.00,5997.00
+98,"Bhavana Singh","Wireless Mouse",1,799.00,0.00,799.00
+98,"Bhavana Singh","Wired Earphones",3,499.00,49.90,1447.10
+98,"Bhavana Singh","Data Analytics Guide",2,699.00,0.00,1398.00
+99,"Kiran Patel","Cotton T-Shirt",4,599.00,59.90,2336.10
+99,"Kiran Patel",Sunscreen,1,599.00,0.00,599.00
+99,"Kiran Patel","Plush Toy",3,499.00,49.90,1447.10
+99,"Kiran Patel","Board Game",3,1199.00,59.95,3537.05
+100,"Sahana Sharma",Hoodie,4,1499.00,0.00,5996.00
+101,"Vijay Kumar",Moisturizer,1,499.00,24.95,474.05
+101,"Vijay Kumar","Mechanical Keyboard",4,3499.00,0.00,13996.00
+102,"Farhan Rao","Cotton T-Shirt",3,599.00,59.90,1737.10
+102,"Farhan Rao","Face Wash",2,349.00,17.45,680.55
+102,"Farhan Rao","Wireless Mouse",3,799.00,39.95,2357.05
+103,"Nikhil Reddy","Face Wash",2,349.00,34.90,663.10
+103,"Nikhil Reddy","SQL Handbook",3,599.00,0.00,1797.00
+103,"Nikhil Reddy","Building Blocks",1,999.00,49.95,949.05
+103,"Nikhil Reddy","Ball Pen Pack",3,149.00,14.90,432.10
+104,"Siddharth Shetty",Shampoo,2,399.00,0.00,798.00
+105,"Akash Bose",Cookbook,3,549.00,0.00,1647.00
+105,"Akash Bose","Plush Toy",4,499.00,49.90,1946.10
+106,"Jaya Pillai","Electric Kettle",2,1499.00,149.90,2848.10
+106,"Jaya Pillai",Jeans,2,1799.00,179.90,3418.10
+106,"Jaya Pillai","Ball Pen Pack",1,149.00,14.90,134.10
+107,"Rahul Jain",Hoodie,3,1499.00,74.95,4422.05
+107,"Rahul Jain","Mechanical Keyboard",2,3499.00,0.00,6998.00
+107,"Rahul Jain","Hair Serum",1,649.00,32.45,616.55
+107,"Rahul Jain","Travel Backpack",3,1999.00,99.95,5897.05
+108,"Teja Kulkarni","Mechanical Keyboard",2,3499.00,174.95,6823.05
+109,"Charan Chowdhury","Yoga Mat",4,999.00,49.95,3946.05
+109,"Charan Chowdhury","Mechanical Keyboard",4,3499.00,349.90,13646.10
+110,"Lakshmi Nair","Mechanical Keyboard",4,3499.00,0.00,13996.00
+110,"Lakshmi Nair","Hair Serum",3,649.00,32.45,1914.55
+110,"Lakshmi Nair","Board Game",1,1199.00,0.00,1199.00
+111,"Sai Joshi",Webcam,2,2299.00,0.00,4598.00
+111,"Sai Joshi","Laptop Stand",4,899.00,44.95,3551.05
+111,"Sai Joshi","Cotton T-Shirt",2,599.00,59.90,1138.10
+111,"Sai Joshi","Mechanical Keyboard",4,3499.00,174.95,13821.05
+112,"Yamini Mishra",Webcam,3,2299.00,114.95,6782.05
+113,"Gautam Das","Wired Earphones",1,499.00,49.90,449.10
+113,"Gautam Das","Casual Shirt",4,1299.00,129.90,5066.10
+114,"Pooja Iyer","Power Bank",1,1599.00,159.90,1439.10
+114,"Pooja Iyer","Coloring Book",4,249.00,0.00,996.00
+114,"Pooja Iyer","Data Analytics Guide",2,699.00,34.95,1363.05
+115,"Sneha Verma",Moisturizer,3,499.00,0.00,1497.00
+115,"Sneha Verma","Water Bottle",2,399.00,0.00,798.00
+115,"Sneha Verma","Dumbbell Pair",4,1599.00,159.90,6236.10
+115,"Sneha Verma","Data Analytics Guide",4,699.00,69.90,2726.10
+116,"Ananya Naidu","Hair Serum",4,649.00,32.45,2563.55
+117,"Karthik Gupta","Coloring Book",2,249.00,0.00,498.00
+117,"Karthik Gupta","USB-C Hub",3,1899.00,0.00,5697.00
+118,"Ravi Singh","Printer Paper",4,399.00,39.90,1556.10
+118,"Ravi Singh","Wired Earphones",3,499.00,24.95,1472.05
+118,"Ravi Singh",Sunscreen,1,599.00,29.95,569.05
+119,"Uday Patel","Hair Serum",3,649.00,32.45,1914.55
+119,"Uday Patel","Dumbbell Pair",3,1599.00,0.00,4797.00
+119,"Uday Patel","Laptop Stand",1,899.00,0.00,899.00
+119,"Uday Patel","Yoga Mat",1,999.00,99.90,899.10
+120,"Deepa Sharma","SQL Handbook",3,599.00,59.90,1737.10
+121,"Manoj Kumar",Hoodie,1,1499.00,0.00,1499.00
+121,"Manoj Kumar","Yoga Mat",1,999.00,49.95,949.05
+122,"Sanjay Rao","Data Analytics Guide",4,699.00,0.00,2796.00
+122,"Sanjay Rao","SQL Handbook",2,599.00,29.95,1168.05
+122,"Sanjay Rao",Moisturizer,4,499.00,24.95,1971.05
+123,"Aarav Reddy","Storage Containers",2,699.00,0.00,1398.00
+123,"Aarav Reddy","Desk Organizer",2,499.00,49.90,948.10
+123,"Aarav Reddy","Building Blocks",1,999.00,0.00,999.00
+123,"Aarav Reddy","Yoga Mat",1,999.00,0.00,999.00
+124,"Harini Shetty","Power Bank",3,1599.00,0.00,4797.00
+125,"Pranav Bose","Wireless Mouse",4,799.00,0.00,3196.00
+125,"Pranav Bose","Building Blocks",2,999.00,99.90,1898.10
+126,"Suresh Pillai","Printer Paper",4,399.00,19.95,1576.05
+126,"Suresh Pillai","Dumbbell Pair",2,1599.00,79.95,3118.05
+126,"Suresh Pillai","LED Desk Lamp",1,1199.00,59.95,1139.05
+127,"Arjun Jain","Power Bank",2,1599.00,0.00,3198.00
+127,"Arjun Jain","Travel Backpack",1,1999.00,0.00,1999.00
+127,"Arjun Jain",Hoodie,1,1499.00,0.00,1499.00
+127,"Arjun Jain",Webcam,1,2299.00,114.95,2184.05
+128,"Kavya Kulkarni","SQL Handbook",3,599.00,29.95,1767.05
+129,"Riya Chowdhury","Storage Containers",4,699.00,0.00,2796.00
+129,"Riya Chowdhury",Football,3,899.00,89.90,2607.10
+130,"Varsha Nair","Power Bank",1,1599.00,0.00,1599.00
+130,"Varsha Nair","Data Analytics Guide",1,699.00,69.90,629.10
+130,"Varsha Nair","Skipping Rope",2,299.00,14.95,583.05
+131,"Divya Joshi","Ball Pen Pack",4,149.00,0.00,596.00
+131,"Divya Joshi","Cotton T-Shirt",1,599.00,29.95,569.05
+131,"Divya Joshi","Puzzle Game",4,699.00,34.95,2761.05
+131,"Divya Joshi","Travel Backpack",3,1999.00,99.95,5897.05
+132,"Meera Mishra","Desk Organizer",2,499.00,49.90,948.10
+133,"Shreya Das","Printer Paper",3,399.00,39.90,1157.10
+133,"Shreya Das","Laptop Stand",2,899.00,89.90,1708.10
+134,"Aditi Iyer","Wireless Mouse",1,799.00,0.00,799.00
+134,"Aditi Iyer",Cookbook,1,549.00,54.90,494.10
+134,"Aditi Iyer","Desk Organizer",2,499.00,24.95,973.05
+135,"Ishaan Verma","LED Desk Lamp",4,1199.00,59.95,4736.05
+135,"Ishaan Verma","Storage Containers",3,699.00,0.00,2097.00
+135,"Ishaan Verma","SQL Handbook",4,599.00,59.90,2336.10
+135,"Ishaan Verma","Water Bottle",4,399.00,39.90,1556.10
+136,"Priya Naidu","LED Desk Lamp",1,1199.00,119.90,1079.10
+137,"Tanvi Gupta",Cookbook,3,549.00,54.90,1592.10
+137,"Tanvi Gupta","Electric Kettle",2,1499.00,0.00,2998.00
+138,"Bhavana Singh","Notebook Set",2,299.00,0.00,598.00
+138,"Bhavana Singh","Ball Pen Pack",4,149.00,7.45,588.55
+138,"Bhavana Singh","Coloring Book",1,249.00,0.00,249.00
+139,"Kiran Patel",Hoodie,3,1499.00,0.00,4497.00
+139,"Kiran Patel","Resistance Bands",4,599.00,59.90,2336.10
+139,"Kiran Patel","SQL Handbook",4,599.00,0.00,2396.00
+139,"Kiran Patel",Webcam,1,2299.00,114.95,2184.05
+140,"Sahana Sharma","Plush Toy",2,499.00,24.95,973.05
+141,"Vijay Kumar","SQL Handbook",4,599.00,59.90,2336.10
+141,"Vijay Kumar","Mechanical Keyboard",4,3499.00,174.95,13821.05
+142,"Farhan Rao","Wired Earphones",2,499.00,24.95,973.05
+142,"Farhan Rao",Shampoo,1,399.00,39.90,359.10
+142,"Farhan Rao","Notebook Set",4,299.00,14.95,1181.05
+143,"Nikhil Reddy","USB-C Hub",4,1899.00,189.90,7406.10
+143,"Nikhil Reddy","Wireless Mouse",3,799.00,0.00,2397.00
+143,"Nikhil Reddy","Resistance Bands",1,599.00,0.00,599.00
+143,"Nikhil Reddy","Storage Containers",1,699.00,69.90,629.10
+144,"Siddharth Shetty","SQL Handbook",3,599.00,59.90,1737.10
+145,"Akash Bose","Cotton T-Shirt",2,599.00,0.00,1198.00
+145,"Akash Bose","Puzzle Game",1,699.00,0.00,699.00
+146,"Jaya Pillai",Cookbook,4,549.00,54.90,2141.10
+146,"Jaya Pillai",Shampoo,1,399.00,0.00,399.00
+146,"Jaya Pillai","Wireless Mouse",3,799.00,0.00,2397.00
+147,"Rahul Jain","Water Bottle",1,399.00,39.90,359.10
+147,"Rahul Jain","Power Bank",3,1599.00,159.90,4637.10
+147,"Rahul Jain","Electric Kettle",1,1499.00,74.95,1424.05
+147,"Rahul Jain","Travel Backpack",3,1999.00,199.90,5797.10
+148,"Teja Kulkarni","USB-C Hub",1,1899.00,94.95,1804.05
+149,"Charan Chowdhury","Skipping Rope",3,299.00,29.90,867.10
+149,"Charan Chowdhury","Hair Serum",2,649.00,32.45,1265.55
+150,"Lakshmi Nair",Cookbook,4,549.00,0.00,2196.00
+150,"Lakshmi Nair","Electric Kettle",3,1499.00,74.95,4422.05
+150,"Lakshmi Nair",Shampoo,2,399.00,19.95,778.05
+151,"Sai Joshi","Storage Containers",2,699.00,34.95,1363.05
+151,"Sai Joshi","USB-C Hub",1,1899.00,94.95,1804.05
+151,"Sai Joshi","Desk Organizer",3,499.00,0.00,1497.00
+151,"Sai Joshi","Skipping Rope",4,299.00,14.95,1181.05
+152,"Yamini Mishra","USB-C Hub",1,1899.00,189.90,1709.10
+153,"Gautam Das",Football,2,899.00,89.90,1708.10
+153,"Gautam Das",Hoodie,2,1499.00,149.90,2848.10
+154,"Pooja Iyer","Data Analytics Guide",4,699.00,69.90,2726.10
+154,"Pooja Iyer","LED Desk Lamp",4,1199.00,119.90,4676.10
+154,"Pooja Iyer",Football,1,899.00,0.00,899.00
+155,"Sneha Verma",Cookbook,1,549.00,54.90,494.10
+155,"Sneha Verma",Sunscreen,1,599.00,59.90,539.10
+155,"Sneha Verma","Printer Paper",3,399.00,0.00,1197.00
+155,"Sneha Verma","Electric Kettle",2,1499.00,0.00,2998.00
+156,"Ananya Naidu","Data Analytics Guide",2,699.00,34.95,1363.05
+157,"Karthik Gupta","Cotton T-Shirt",2,599.00,0.00,1198.00
+157,"Karthik Gupta","Casual Shirt",4,1299.00,64.95,5131.05
+158,"Ravi Singh",Sunscreen,3,599.00,59.90,1737.10
+158,"Ravi Singh","Bluetooth Speaker",3,2499.00,124.95,7372.05
+158,"Ravi Singh","Casual Shirt",2,1299.00,129.90,2468.10
+159,"Uday Patel","Resistance Bands",3,599.00,29.95,1767.05
+159,"Uday Patel",Sunscreen,1,599.00,0.00,599.00
+159,"Uday Patel","Data Analytics Guide",3,699.00,34.95,2062.05
+159,"Uday Patel","Notebook Set",2,299.00,0.00,598.00
+160,"Deepa Sharma","Cotton T-Shirt",1,599.00,0.00,599.00
+161,"Manoj Kumar","LED Desk Lamp",2,1199.00,0.00,2398.00
+161,"Manoj Kumar","Face Wash",1,349.00,0.00,349.00
+162,"Sanjay Rao","USB-C Hub",3,1899.00,0.00,5697.00
+162,"Sanjay Rao","Board Game",4,1199.00,59.95,4736.05
+162,"Sanjay Rao","Python Basics",1,499.00,0.00,499.00
+163,"Aarav Reddy",Jeans,2,1799.00,179.90,3418.10
+163,"Aarav Reddy","Building Blocks",4,999.00,49.95,3946.05
+163,"Aarav Reddy",Football,2,899.00,0.00,1798.00
+163,"Aarav Reddy","Desk Organizer",4,499.00,0.00,1996.00
+164,"Harini Shetty","Python Basics",1,499.00,49.90,449.10
+165,"Pranav Bose","Python Basics",2,499.00,0.00,998.00
+165,"Pranav Bose","Bluetooth Speaker",2,2499.00,249.90,4748.10
+166,"Suresh Pillai",Jeans,1,1799.00,179.90,1619.10
+166,"Suresh Pillai",Moisturizer,3,499.00,0.00,1497.00
+166,"Suresh Pillai","Resistance Bands",4,599.00,59.90,2336.10
+167,"Arjun Jain","Notebook Set",3,299.00,29.90,867.10
+167,"Arjun Jain","Power Bank",3,1599.00,79.95,4717.05
+167,"Arjun Jain",Football,2,899.00,44.95,1753.05
+167,"Arjun Jain",Webcam,1,2299.00,229.90,2069.10
+168,"Kavya Kulkarni",Moisturizer,4,499.00,49.90,1946.10
+169,"Riya Chowdhury","Travel Backpack",2,1999.00,0.00,3998.00
+169,"Riya Chowdhury","Resistance Bands",2,599.00,59.90,1138.10
+170,"Varsha Nair","Bluetooth Speaker",2,2499.00,124.95,4873.05
+170,"Varsha Nair","Water Bottle",1,399.00,19.95,379.05
+170,"Varsha Nair","SQL Handbook",3,599.00,29.95,1767.05
+171,"Divya Joshi","Casual Shirt",1,1299.00,0.00,1299.00
+171,"Divya Joshi","Hair Serum",4,649.00,64.90,2531.10
+171,"Divya Joshi","SQL Handbook",4,599.00,59.90,2336.10
+171,"Divya Joshi","USB-C Hub",3,1899.00,0.00,5697.00
+172,"Meera Mishra","LED Desk Lamp",1,1199.00,119.90,1079.10
+173,"Shreya Das","Coloring Book",2,249.00,24.90,473.10
+173,"Shreya Das",Shampoo,4,399.00,0.00,1596.00
+174,"Aditi Iyer",Football,3,899.00,89.90,2607.10
+174,"Aditi Iyer","Yoga Mat",2,999.00,0.00,1998.00
+174,"Aditi Iyer",Shampoo,2,399.00,19.95,778.05
+175,"Ishaan Verma","Coloring Book",4,249.00,12.45,983.55
+175,"Ishaan Verma",Webcam,3,2299.00,114.95,6782.05
+175,"Ishaan Verma","Water Bottle",3,399.00,0.00,1197.00
+175,"Ishaan Verma","Face Wash",1,349.00,34.90,314.10
+176,"Priya Naidu","Dumbbell Pair",3,1599.00,0.00,4797.00
+177,"Tanvi Gupta",Jeans,4,1799.00,89.95,7106.05
+177,"Tanvi Gupta","SQL Handbook",1,599.00,59.90,539.10
+178,"Bhavana Singh","USB-C Hub",3,1899.00,94.95,5602.05
+178,"Bhavana Singh",Shampoo,1,399.00,39.90,359.10
+178,"Bhavana Singh","Wireless Mouse",3,799.00,79.90,2317.10
+179,"Kiran Patel","Laptop Stand",3,899.00,0.00,2697.00
+179,"Kiran Patel","Travel Backpack",1,1999.00,99.95,1899.05
+179,"Kiran Patel",Jeans,4,1799.00,0.00,7196.00
+179,"Kiran Patel","Skipping Rope",4,299.00,29.90,1166.10
+180,"Sahana Sharma",Shampoo,2,399.00,19.95,778.05
+181,"Vijay Kumar","Power Bank",4,1599.00,0.00,6396.00
+181,"Vijay Kumar","Resistance Bands",2,599.00,59.90,1138.10
+182,"Farhan Rao","Printer Paper",4,399.00,0.00,1596.00
+182,"Farhan Rao","Yoga Mat",2,999.00,99.90,1898.10
+182,"Farhan Rao","Water Bottle",2,399.00,19.95,778.05
+183,"Nikhil Reddy","Desk Organizer",1,499.00,49.90,449.10
+183,"Nikhil Reddy",Webcam,3,2299.00,0.00,6897.00
+183,"Nikhil Reddy",Sunscreen,2,599.00,0.00,1198.00
+183,"Nikhil Reddy","Yoga Mat",1,999.00,0.00,999.00
+184,"Siddharth Shetty",Moisturizer,4,499.00,0.00,1996.00
+185,"Akash Bose","Ball Pen Pack",2,149.00,0.00,298.00
+185,"Akash Bose",Cookbook,4,549.00,54.90,2141.10
+186,"Jaya Pillai","Storage Containers",1,699.00,0.00,699.00
+186,"Jaya Pillai",Jeans,2,1799.00,89.95,3508.05
+186,"Jaya Pillai",Sunscreen,1,599.00,0.00,599.00
+187,"Rahul Jain","Face Wash",2,349.00,34.90,663.10
+187,"Rahul Jain","Casual Shirt",2,1299.00,64.95,2533.05
+187,"Rahul Jain","Printer Paper",3,399.00,39.90,1157.10
+187,"Rahul Jain","Dumbbell Pair",1,1599.00,159.90,1439.10
+188,"Teja Kulkarni","Desk Organizer",2,499.00,24.95,973.05
+189,"Charan Chowdhury",Moisturizer,1,499.00,49.90,449.10
+189,"Charan Chowdhury",Cookbook,4,549.00,0.00,2196.00
+190,"Lakshmi Nair","Wireless Mouse",1,799.00,79.90,719.10
+190,"Lakshmi Nair","Desk Organizer",1,499.00,0.00,499.00
+190,"Lakshmi Nair","Ball Pen Pack",1,149.00,14.90,134.10
+191,"Sai Joshi",Hoodie,3,1499.00,74.95,4422.05
+191,"Sai Joshi",Shampoo,2,399.00,0.00,798.00
+191,"Sai Joshi","Hair Serum",1,649.00,32.45,616.55
+191,"Sai Joshi","Coloring Book",3,249.00,24.90,722.10
+192,"Yamini Mishra","Yoga Mat",3,999.00,0.00,2997.00
+193,"Gautam Das","Building Blocks",1,999.00,49.95,949.05
+193,"Gautam Das","Puzzle Game",1,699.00,0.00,699.00
+194,"Pooja Iyer","Puzzle Game",1,699.00,34.95,664.05
+194,"Pooja Iyer",Hoodie,3,1499.00,74.95,4422.05
+194,"Pooja Iyer",Webcam,3,2299.00,229.90,6667.10
+195,"Sneha Verma","Board Game",4,1199.00,59.95,4736.05
+195,"Sneha Verma","Cotton T-Shirt",1,599.00,59.90,539.10
+195,"Sneha Verma","Wired Earphones",1,499.00,0.00,499.00
+195,"Sneha Verma","Ball Pen Pack",3,149.00,7.45,439.55
+196,"Ananya Naidu",Webcam,3,2299.00,114.95,6782.05
+197,"Karthik Gupta","Printer Paper",3,399.00,0.00,1197.00
+197,"Karthik Gupta","Resistance Bands",2,599.00,0.00,1198.00
+198,"Ravi Singh","Wired Earphones",2,499.00,0.00,998.00
+198,"Ravi Singh","Data Analytics Guide",1,699.00,34.95,664.05
+198,"Ravi Singh","Desk Organizer",2,499.00,49.90,948.10
+199,"Uday Patel","Python Basics",4,499.00,24.95,1971.05
+199,"Uday Patel",Jeans,3,1799.00,179.90,5217.10
+199,"Uday Patel","Electric Kettle",1,1499.00,149.90,1349.10
+199,"Uday Patel","Bluetooth Speaker",2,2499.00,0.00,4998.00
+200,"Deepa Sharma","USB-C Hub",1,1899.00,189.90,1709.10
+201,"Manoj Kumar","Data Analytics Guide",3,699.00,34.95,2062.05
+201,"Manoj Kumar","Board Game",3,1199.00,59.95,3537.05
+202,"Sanjay Rao","Printer Paper",4,399.00,39.90,1556.10
+202,"Sanjay Rao","Power Bank",2,1599.00,0.00,3198.00
+202,"Sanjay Rao","Building Blocks",4,999.00,49.95,3946.05
+203,"Aarav Reddy",Sunscreen,4,599.00,59.90,2336.10
+203,"Aarav Reddy","Dumbbell Pair",3,1599.00,0.00,4797.00
+203,"Aarav Reddy",Jeans,4,1799.00,0.00,7196.00
+203,"Aarav Reddy","Face Wash",1,349.00,0.00,349.00
+204,"Harini Shetty","Plush Toy",2,499.00,49.90,948.10
+205,"Pranav Bose",Moisturizer,1,499.00,0.00,499.00
+205,"Pranav Bose","Data Analytics Guide",4,699.00,69.90,2726.10
+206,"Suresh Pillai","Electric Kettle",2,1499.00,0.00,2998.00
+206,"Suresh Pillai","Wireless Mouse",2,799.00,0.00,1598.00
+206,"Suresh Pillai","LED Desk Lamp",1,1199.00,0.00,1199.00
+207,"Arjun Jain",Shampoo,1,399.00,19.95,379.05
+207,"Arjun Jain","Python Basics",1,499.00,0.00,499.00
+207,"Arjun Jain","Casual Shirt",3,1299.00,0.00,3897.00
+207,"Arjun Jain","Laptop Stand",2,899.00,44.95,1753.05
+208,"Kavya Kulkarni","Building Blocks",4,999.00,49.95,3946.05
+209,"Riya Chowdhury","Mechanical Keyboard",3,3499.00,0.00,10497.00
+209,"Riya Chowdhury",Cookbook,4,549.00,54.90,2141.10
+210,"Varsha Nair","Data Analytics Guide",4,699.00,34.95,2761.05
+210,"Varsha Nair","Water Bottle",1,399.00,39.90,359.10
+210,"Varsha Nair","Building Blocks",4,999.00,0.00,3996.00
+211,"Divya Joshi","Storage Containers",2,699.00,34.95,1363.05
+211,"Divya Joshi","Building Blocks",4,999.00,49.95,3946.05
+211,"Divya Joshi","Laptop Stand",1,899.00,89.90,809.10
+211,"Divya Joshi",Cookbook,4,549.00,27.45,2168.55
+212,"Meera Mishra","Coloring Book",1,249.00,24.90,224.10
+213,"Shreya Das","Yoga Mat",4,999.00,0.00,3996.00
+213,"Shreya Das","Puzzle Game",1,699.00,69.90,629.10
+214,"Aditi Iyer","Printer Paper",4,399.00,39.90,1556.10
+214,"Aditi Iyer",Webcam,2,2299.00,114.95,4483.05
+214,"Aditi Iyer",Shampoo,2,399.00,39.90,758.10
+215,"Ishaan Verma",Cookbook,1,549.00,54.90,494.10
+215,"Ishaan Verma","Puzzle Game",3,699.00,34.95,2062.05
+215,"Ishaan Verma","Cotton T-Shirt",2,599.00,29.95,1168.05
+215,"Ishaan Verma","Board Game",3,1199.00,0.00,3597.00
+216,"Priya Naidu","Puzzle Game",3,699.00,69.90,2027.10
+217,"Tanvi Gupta","SQL Handbook",4,599.00,0.00,2396.00
+217,"Tanvi Gupta","Data Analytics Guide",4,699.00,69.90,2726.10
+218,"Bhavana Singh","Notebook Set",2,299.00,29.90,568.10
+218,"Bhavana Singh","Laptop Stand",3,899.00,0.00,2697.00
+218,"Bhavana Singh","Plush Toy",2,499.00,24.95,973.05
+219,"Kiran Patel","Data Analytics Guide",1,699.00,34.95,664.05
+219,"Kiran Patel","Notebook Set",4,299.00,0.00,1196.00
+219,"Kiran Patel","Puzzle Game",4,699.00,69.90,2726.10
+219,"Kiran Patel","Power Bank",1,1599.00,159.90,1439.10
+220,"Sahana Sharma","Ball Pen Pack",1,149.00,14.90,134.10
+221,"Vijay Kumar","Data Analytics Guide",3,699.00,0.00,2097.00
+221,"Vijay Kumar","Notebook Set",2,299.00,29.90,568.10
+222,"Farhan Rao","Resistance Bands",2,599.00,29.95,1168.05
+222,"Farhan Rao","Yoga Mat",2,999.00,0.00,1998.00
+222,"Farhan Rao","Travel Backpack",1,1999.00,199.90,1799.10
+223,"Nikhil Reddy","Wired Earphones",3,499.00,24.95,1472.05
+223,"Nikhil Reddy","Storage Containers",3,699.00,34.95,2062.05
+223,"Nikhil Reddy","Electric Kettle",1,1499.00,149.90,1349.10
+223,"Nikhil Reddy","Python Basics",3,499.00,24.95,1472.05
+224,"Siddharth Shetty","Face Wash",3,349.00,0.00,1047.00
+225,"Akash Bose","Electric Kettle",1,1499.00,74.95,1424.05
+225,"Akash Bose",Hoodie,2,1499.00,149.90,2848.10
+226,"Jaya Pillai","Power Bank",1,1599.00,0.00,1599.00
+226,"Jaya Pillai",Sunscreen,4,599.00,29.95,2366.05
+226,"Jaya Pillai","Resistance Bands",4,599.00,59.90,2336.10
+227,"Rahul Jain","Travel Backpack",4,1999.00,99.95,7896.05
+227,"Rahul Jain","Building Blocks",4,999.00,99.90,3896.10
+227,"Rahul Jain",Sunscreen,2,599.00,59.90,1138.10
+227,"Rahul Jain","Mechanical Keyboard",4,3499.00,0.00,13996.00
+228,"Teja Kulkarni",Hoodie,4,1499.00,149.90,5846.10
+229,"Charan Chowdhury",Sunscreen,2,599.00,29.95,1168.05
+229,"Charan Chowdhury","Face Wash",1,349.00,34.90,314.10
+230,"Lakshmi Nair","Hair Serum",2,649.00,32.45,1265.55
+230,"Lakshmi Nair","Bluetooth Speaker",3,2499.00,124.95,7372.05
+230,"Lakshmi Nair","Dumbbell Pair",3,1599.00,0.00,4797.00
+231,"Sai Joshi","Face Wash",2,349.00,17.45,680.55
+231,"Sai Joshi","Board Game",1,1199.00,59.95,1139.05
+231,"Sai Joshi","Wireless Mouse",4,799.00,39.95,3156.05
+231,"Sai Joshi",Football,3,899.00,89.90,2607.10
+232,"Yamini Mishra","Desk Organizer",2,499.00,0.00,998.00
+233,"Gautam Das","Face Wash",4,349.00,0.00,1396.00
+233,"Gautam Das",Sunscreen,3,599.00,59.90,1737.10
+234,"Pooja Iyer","Travel Backpack",3,1999.00,199.90,5797.10
+234,"Pooja Iyer","Coloring Book",4,249.00,0.00,996.00
+234,"Pooja Iyer","Python Basics",1,499.00,0.00,499.00
+235,"Sneha Verma","Plush Toy",1,499.00,0.00,499.00
+235,"Sneha Verma","Python Basics",1,499.00,24.95,474.05
+235,"Sneha Verma","Notebook Set",1,299.00,14.95,284.05
+235,"Sneha Verma",Shampoo,4,399.00,39.90,1556.10
+236,"Ananya Naidu","Plush Toy",2,499.00,24.95,973.05
+237,"Karthik Gupta","Bluetooth Speaker",1,2499.00,249.90,2249.10
+237,"Karthik Gupta","Face Wash",1,349.00,17.45,331.55
+238,"Ravi Singh","Resistance Bands",2,599.00,59.90,1138.10
+238,"Ravi Singh",Moisturizer,3,499.00,0.00,1497.00
+238,"Ravi Singh","Cotton T-Shirt",1,599.00,0.00,599.00
+239,"Uday Patel","Building Blocks",3,999.00,99.90,2897.10
+239,"Uday Patel","Storage Containers",3,699.00,69.90,2027.10
+239,"Uday Patel","Printer Paper",3,399.00,0.00,1197.00
+239,"Uday Patel","Travel Backpack",3,1999.00,99.95,5897.05
+240,"Deepa Sharma","Bluetooth Speaker",4,2499.00,249.90,9746.10
+241,"Manoj Kumar",Moisturizer,1,499.00,0.00,499.00
+241,"Manoj Kumar","Hair Serum",2,649.00,0.00,1298.00
+242,"Sanjay Rao","Dumbbell Pair",1,1599.00,0.00,1599.00
+242,"Sanjay Rao","Bluetooth Speaker",3,2499.00,124.95,7372.05
+242,"Sanjay Rao","Wired Earphones",4,499.00,49.90,1946.10
+243,"Aarav Reddy",Shampoo,1,399.00,19.95,379.05
+243,"Aarav Reddy","Storage Containers",3,699.00,0.00,2097.00
+243,"Aarav Reddy","Building Blocks",1,999.00,0.00,999.00
+243,"Aarav Reddy","Casual Shirt",4,1299.00,0.00,5196.00
+244,"Harini Shetty","Mechanical Keyboard",2,3499.00,349.90,6648.10
+245,"Pranav Bose","SQL Handbook",4,599.00,29.95,2366.05
+245,"Pranav Bose","Face Wash",1,349.00,0.00,349.00
+246,"Suresh Pillai","Yoga Mat",1,999.00,0.00,999.00
+246,"Suresh Pillai",Hoodie,3,1499.00,149.90,4347.10
+246,"Suresh Pillai","Building Blocks",4,999.00,0.00,3996.00
+247,"Arjun Jain","Yoga Mat",2,999.00,49.95,1948.05
+247,"Arjun Jain","Resistance Bands",4,599.00,59.90,2336.10
+247,"Arjun Jain","Face Wash",4,349.00,34.90,1361.10
+247,"Arjun Jain","Notebook Set",2,299.00,14.95,583.05
+248,"Kavya Kulkarni",Sunscreen,1,599.00,59.90,539.10
+249,"Riya Chowdhury","SQL Handbook",4,599.00,59.90,2336.10
+249,"Riya Chowdhury","Wired Earphones",2,499.00,0.00,998.00
+250,"Varsha Nair","Board Game",3,1199.00,119.90,3477.10
+250,"Varsha Nair","Bluetooth Speaker",3,2499.00,0.00,7497.00
+250,"Varsha Nair","Travel Backpack",1,1999.00,0.00,1999.00

@@ -1,0 +1,41 @@
+Category_ID,Category_Name,Product_ID,Product_Name
+1,Electronics,1,"Wireless Mouse"
+1,Electronics,2,"Bluetooth Speaker"
+1,Electronics,3,"USB-C Hub"
+1,Electronics,4,"Mechanical Keyboard"
+1,Electronics,5,"Power Bank"
+1,Electronics,6,"Wired Earphones"
+1,Electronics,33,Webcam
+2,"Home & Kitchen",7,"LED Desk Lamp"
+2,"Home & Kitchen",8,"Water Bottle"
+2,"Home & Kitchen",9,"Storage Containers"
+2,"Home & Kitchen",10,"Electric Kettle"
+2,"Home & Kitchen",34,"Laptop Stand"
+3,Clothing,11,"Cotton T-Shirt"
+3,Clothing,12,"Casual Shirt"
+3,Clothing,13,Jeans
+3,Clothing,14,Hoodie
+3,Clothing,35,"Travel Backpack"
+4,Books,15,"Python Basics"
+4,Books,16,"Data Analytics Guide"
+4,Books,17,"SQL Handbook"
+4,Books,36,Cookbook
+5,Sports,21,"Yoga Mat"
+5,Sports,22,"Resistance Bands"
+5,Sports,23,Football
+5,Sports,24,"Skipping Rope"
+5,Sports,37,"Dumbbell Pair"
+6,Beauty,25,"Face Wash"
+6,Beauty,26,Moisturizer
+6,Beauty,27,Sunscreen
+6,Beauty,28,Shampoo
+6,Beauty,38,"Hair Serum"
+7,Toys,29,"Puzzle Game"
+7,Toys,30,"Building Blocks"
+7,Toys,31,"Board Game"
+7,Toys,32,"Plush Toy"
+7,Toys,39,"Coloring Book"
+8,"Office Supplies",18,"Notebook Set"
+8,"Office Supplies",19,"Ball Pen Pack"
+8,"Office Supplies",20,"Desk Organizer"
+8,"Office Supplies",40,"Printer Paper"

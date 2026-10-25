@@ -1,0 +1,6 @@
+order_status,Total_Orders,Average_Units_Per_Order
+CANCELLED,50,6.48
+DELIVERED,50,6.40
+PROCESSING,50,6.46
+RETURNED,50,6.20
+SHIPPED,50,6.02

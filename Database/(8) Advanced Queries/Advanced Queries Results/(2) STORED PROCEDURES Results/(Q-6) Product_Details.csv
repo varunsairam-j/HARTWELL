@@ -1,0 +1,41 @@
+product_id,product_name,category_id,unit_price,unit_cost,stock_quantity,product_status
+1,"Wireless Mouse",1,799.00,420.00,17,ACTIVE
+2,"Bluetooth Speaker",1,2499.00,1450.00,24,ACTIVE
+3,"USB-C Hub",1,1899.00,1050.00,31,ACTIVE
+4,"Mechanical Keyboard",1,3499.00,2200.00,38,ACTIVE
+5,"Power Bank",1,1599.00,900.00,45,ACTIVE
+6,"Wired Earphones",1,499.00,210.00,52,ACTIVE
+7,"LED Desk Lamp",2,1199.00,620.00,59,ACTIVE
+8,"Water Bottle",2,399.00,150.00,66,ACTIVE
+9,"Storage Containers",2,699.00,330.00,73,ACTIVE
+10,"Electric Kettle",2,1499.00,850.00,80,ACTIVE
+11,"Cotton T-Shirt",3,599.00,250.00,87,INACTIVE
+12,"Casual Shirt",3,1299.00,650.00,94,ACTIVE
+13,Jeans,3,1799.00,950.00,11,ACTIVE
+14,Hoodie,3,1499.00,800.00,18,ACTIVE
+15,"Python Basics",4,499.00,220.00,25,ACTIVE
+16,"Data Analytics Guide",4,699.00,310.00,32,ACTIVE
+17,"SQL Handbook",4,599.00,260.00,39,ACTIVE
+18,"Notebook Set",8,299.00,110.00,46,ACTIVE
+19,"Ball Pen Pack",8,149.00,45.00,53,ACTIVE
+20,"Desk Organizer",8,499.00,220.00,60,ACTIVE
+21,"Yoga Mat",5,999.00,480.00,67,ACTIVE
+22,"Resistance Bands",5,599.00,240.00,74,INACTIVE
+23,Football,5,899.00,430.00,81,ACTIVE
+24,"Skipping Rope",5,299.00,100.00,88,ACTIVE
+25,"Face Wash",6,349.00,140.00,95,ACTIVE
+26,Moisturizer,6,499.00,210.00,12,ACTIVE
+27,Sunscreen,6,599.00,260.00,19,ACTIVE
+28,Shampoo,6,399.00,170.00,26,ACTIVE
+29,"Puzzle Game",7,699.00,320.00,33,ACTIVE
+30,"Building Blocks",7,999.00,520.00,40,ACTIVE
+31,"Board Game",7,1199.00,610.00,47,ACTIVE
+32,"Plush Toy",7,499.00,190.00,54,ACTIVE
+33,Webcam,1,2299.00,1300.00,61,INACTIVE
+34,"Laptop Stand",2,899.00,430.00,68,ACTIVE
+35,"Travel Backpack",3,1999.00,1050.00,75,ACTIVE
+36,Cookbook,4,549.00,240.00,82,ACTIVE
+37,"Dumbbell Pair",5,1599.00,900.00,89,ACTIVE
+38,"Hair Serum",6,649.00,280.00,96,ACTIVE
+39,"Coloring Book",7,249.00,90.00,13,ACTIVE
+40,"Printer Paper",8,399.00,210.00,20,ACTIVE

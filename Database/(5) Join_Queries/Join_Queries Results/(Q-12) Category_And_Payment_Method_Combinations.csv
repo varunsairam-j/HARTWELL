@@ -1,0 +1,41 @@
+Category_Name,Payment_Method
+Beauty,"Credit Card"
+Beauty,"Debit Card"
+Beauty,"Net Banking"
+Beauty,UPI
+Beauty,Wallet
+Books,"Credit Card"
+Books,"Debit Card"
+Books,"Net Banking"
+Books,UPI
+Books,Wallet
+Clothing,"Credit Card"
+Clothing,"Debit Card"
+Clothing,"Net Banking"
+Clothing,UPI
+Clothing,Wallet
+Electronics,"Credit Card"
+Electronics,"Debit Card"
+Electronics,"Net Banking"
+Electronics,UPI
+Electronics,Wallet
+"Home & Kitchen","Credit Card"
+"Home & Kitchen","Debit Card"
+"Home & Kitchen","Net Banking"
+"Home & Kitchen",UPI
+"Home & Kitchen",Wallet
+"Office Supplies","Credit Card"
+"Office Supplies","Debit Card"
+"Office Supplies","Net Banking"
+"Office Supplies",UPI
+"Office Supplies",Wallet
+Sports,"Credit Card"
+Sports,"Debit Card"
+Sports,"Net Banking"
+Sports,UPI
+Sports,Wallet
+Toys,"Credit Card"
+Toys,"Debit Card"
+Toys,"Net Banking"
+Toys,UPI
+Toys,Wallet

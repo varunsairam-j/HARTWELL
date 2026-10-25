@@ -1,0 +1,11 @@
+product_id,product_name,unit_price,product_status
+4,"Mechanical Keyboard",3499.00,ACTIVE
+2,"Bluetooth Speaker",2499.00,ACTIVE
+33,Webcam,2299.00,INACTIVE
+35,"Travel Backpack",1999.00,ACTIVE
+3,"USB-C Hub",1899.00,ACTIVE
+13,Jeans,1799.00,ACTIVE
+5,"Power Bank",1599.00,ACTIVE
+37,"Dumbbell Pair",1599.00,ACTIVE
+10,"Electric Kettle",1499.00,ACTIVE
+14,Hoodie,1499.00,ACTIVE

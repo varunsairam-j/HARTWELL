@@ -1,0 +1,41 @@
+Product_ID,Product_Name,Unit_Price,Product_Price_Category
+19,"Ball Pen Pack",149.00,Budget
+39,"Coloring Book",249.00,Budget
+24,"Skipping Rope",299.00,Budget
+18,"Notebook Set",299.00,Budget
+25,"Face Wash",349.00,Budget
+40,"Printer Paper",399.00,Budget
+28,Shampoo,399.00,Budget
+8,"Water Bottle",399.00,Budget
+32,"Plush Toy",499.00,Budget
+6,"Wired Earphones",499.00,Budget
+26,Moisturizer,499.00,Budget
+15,"Python Basics",499.00,Budget
+20,"Desk Organizer",499.00,Budget
+36,Cookbook,549.00,Mid-Range
+27,Sunscreen,599.00,Mid-Range
+11,"Cotton T-Shirt",599.00,Mid-Range
+22,"Resistance Bands",599.00,Mid-Range
+17,"SQL Handbook",599.00,Mid-Range
+38,"Hair Serum",649.00,Mid-Range
+29,"Puzzle Game",699.00,Mid-Range
+9,"Storage Containers",699.00,Mid-Range
+16,"Data Analytics Guide",699.00,Mid-Range
+1,"Wireless Mouse",799.00,Mid-Range
+34,"Laptop Stand",899.00,Mid-Range
+23,Football,899.00,Mid-Range
+30,"Building Blocks",999.00,Mid-Range
+21,"Yoga Mat",999.00,Mid-Range
+7,"LED Desk Lamp",1199.00,Mid-Range
+31,"Board Game",1199.00,Mid-Range
+12,"Casual Shirt",1299.00,Mid-Range
+10,"Electric Kettle",1499.00,Mid-Range
+14,Hoodie,1499.00,Mid-Range
+5,"Power Bank",1599.00,Mid-Range
+37,"Dumbbell Pair",1599.00,Mid-Range
+13,Jeans,1799.00,Mid-Range
+3,"USB-C Hub",1899.00,Mid-Range
+35,"Travel Backpack",1999.00,Mid-Range
+33,Webcam,2299.00,Premium
+2,"Bluetooth Speaker",2499.00,Premium
+4,"Mechanical Keyboard",3499.00,Premium

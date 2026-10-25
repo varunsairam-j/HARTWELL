@@ -1,0 +1,9 @@
+category_id,category_name,Total_Products,Average_Unit_Price,Total_Stock
+1,Electronics,7,1870.43,268
+2,"Home & Kitchen",5,939.00,346
+3,Clothing,5,1439.00,285
+5,Sports,5,879.00,399
+6,Beauty,5,499.00,248
+7,Toys,5,729.00,187
+4,Books,4,586.50,178
+8,"Office Supplies",4,336.50,179

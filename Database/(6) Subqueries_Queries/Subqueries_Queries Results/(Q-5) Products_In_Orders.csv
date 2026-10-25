@@ -1,0 +1,41 @@
+Product_ID,Product_Name,Unit_Price
+1,"Wireless Mouse",799.00
+2,"Bluetooth Speaker",2499.00
+3,"USB-C Hub",1899.00
+4,"Mechanical Keyboard",3499.00
+5,"Power Bank",1599.00
+6,"Wired Earphones",499.00
+7,"LED Desk Lamp",1199.00
+8,"Water Bottle",399.00
+9,"Storage Containers",699.00
+10,"Electric Kettle",1499.00
+11,"Cotton T-Shirt",599.00
+12,"Casual Shirt",1299.00
+13,Jeans,1799.00
+14,Hoodie,1499.00
+15,"Python Basics",499.00
+16,"Data Analytics Guide",699.00
+17,"SQL Handbook",599.00
+18,"Notebook Set",299.00
+19,"Ball Pen Pack",149.00
+20,"Desk Organizer",499.00
+21,"Yoga Mat",999.00
+22,"Resistance Bands",599.00
+23,Football,899.00
+24,"Skipping Rope",299.00
+25,"Face Wash",349.00
+26,Moisturizer,499.00
+27,Sunscreen,599.00
+28,Shampoo,399.00
+29,"Puzzle Game",699.00
+30,"Building Blocks",999.00
+31,"Board Game",1199.00
+32,"Plush Toy",499.00
+33,Webcam,2299.00
+34,"Laptop Stand",899.00
+35,"Travel Backpack",1999.00
+36,Cookbook,549.00
+37,"Dumbbell Pair",1599.00
+38,"Hair Serum",649.00
+39,"Coloring Book",249.00
+40,"Printer Paper",399.00

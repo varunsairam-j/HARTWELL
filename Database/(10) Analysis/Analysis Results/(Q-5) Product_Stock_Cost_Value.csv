@@ -1,0 +1,41 @@
+product_id,product_name,stock_quantity,unit_cost,Stock_Cost_Value
+4,"Mechanical Keyboard",38,2200.00,83600.00
+37,"Dumbbell Pair",89,900.00,80100.00
+33,Webcam,61,1300.00,79300.00
+35,"Travel Backpack",75,1050.00,78750.00
+10,"Electric Kettle",80,850.00,68000.00
+12,"Casual Shirt",94,650.00,61100.00
+5,"Power Bank",45,900.00,40500.00
+7,"LED Desk Lamp",59,620.00,36580.00
+23,Football,81,430.00,34830.00
+2,"Bluetooth Speaker",24,1450.00,34800.00
+3,"USB-C Hub",31,1050.00,32550.00
+21,"Yoga Mat",67,480.00,32160.00
+34,"Laptop Stand",68,430.00,29240.00
+31,"Board Game",47,610.00,28670.00
+38,"Hair Serum",96,280.00,26880.00
+9,"Storage Containers",73,330.00,24090.00
+11,"Cotton T-Shirt",87,250.00,21750.00
+30,"Building Blocks",40,520.00,20800.00
+36,Cookbook,82,240.00,19680.00
+22,"Resistance Bands",74,240.00,17760.00
+14,Hoodie,18,800.00,14400.00
+25,"Face Wash",95,140.00,13300.00
+20,"Desk Organizer",60,220.00,13200.00
+6,"Wired Earphones",52,210.00,10920.00
+29,"Puzzle Game",33,320.00,10560.00
+13,Jeans,11,950.00,10450.00
+32,"Plush Toy",54,190.00,10260.00
+17,"SQL Handbook",39,260.00,10140.00
+16,"Data Analytics Guide",32,310.00,9920.00
+8,"Water Bottle",66,150.00,9900.00
+24,"Skipping Rope",88,100.00,8800.00
+1,"Wireless Mouse",17,420.00,7140.00
+15,"Python Basics",25,220.00,5500.00
+18,"Notebook Set",46,110.00,5060.00
+27,Sunscreen,19,260.00,4940.00
+28,Shampoo,26,170.00,4420.00
+40,"Printer Paper",20,210.00,4200.00
+26,Moisturizer,12,210.00,2520.00
+19,"Ball Pen Pack",53,45.00,2385.00
+39,"Coloring Book",13,90.00,1170.00

@@ -1,0 +1,21 @@
+product_id,product_name,category_name,unit_price
+38,"Hair Serum",Beauty,649.00
+27,Sunscreen,Beauty,599.00
+16,"Data Analytics Guide",Books,699.00
+17,"SQL Handbook",Books,599.00
+35,"Travel Backpack",Clothing,1999.00
+13,Jeans,Clothing,1799.00
+14,Hoodie,Clothing,1499.00
+4,"Mechanical Keyboard",Electronics,3499.00
+2,"Bluetooth Speaker",Electronics,2499.00
+33,Webcam,Electronics,2299.00
+3,"USB-C Hub",Electronics,1899.00
+10,"Electric Kettle","Home & Kitchen",1499.00
+7,"LED Desk Lamp","Home & Kitchen",1199.00
+20,"Desk Organizer","Office Supplies",499.00
+40,"Printer Paper","Office Supplies",399.00
+37,"Dumbbell Pair",Sports,1599.00
+21,"Yoga Mat",Sports,999.00
+23,Football,Sports,899.00
+31,"Board Game",Toys,1199.00
+30,"Building Blocks",Toys,999.00
