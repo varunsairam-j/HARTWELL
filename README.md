@@ -217,3 +217,5 @@ It serves as a SQL portfolio project for demonstrating database querying, analyt
 **Project:** HARTWELL — E-Commerce Sales & Profitability Analytics Using MySQL
 
 **Primary Focus:** SQL | Data Analysis | Sales Performance | Profitability | Data Quality
+
+ABCD
