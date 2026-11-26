@@ -218,4 +218,3 @@ It serves as a SQL portfolio project for demonstrating database querying, analyt
 
 **Primary Focus:** SQL | Data Analysis | Sales Performance | Profitability | Data Quality
 
-ABCD
